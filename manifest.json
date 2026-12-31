@@ -1014,7 +1014,7 @@
    ],
    "sha256": "c9a3180f09ad02f0ccf57dbea145118308f921854168b3df5e16058d8692dc28",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R13.E13B.Reader.expands_iff",
     "R13.E13B.Reader.response_iff",
@@ -1103,7 +1103,7 @@
    ],
    "sha256": "40544d2a768541e13a4e411cd96f978d1f6c5395427bbf6c0b93e6af32a47454",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R14.E14A.Reader.interaction_energy",
     "R14.E14A.Reader.sums_converge",
@@ -1938,7 +1938,7 @@
    ],
    "sha256": "5641bdadb592a5c46a7a373679c7c05717b94337317127d50b9f7bc1fb5986f6",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R17.Z17E.Box.cutoff_continuous",
     "R17.Z17E.Box.cutoff_box_rays",
