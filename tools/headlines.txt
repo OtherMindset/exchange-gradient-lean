@@ -1,0 +1,32 @@
+# One headline post id per line; the text after '#' is a note. tools/make_package.py takes
+# the import closure of these posts. Add new posts here and run the script again.
+myb43i2l-d2o0wy  # Eq. (4) to the density T; limit points [1/36, 5/72]
+myb5v7uu-m61s2n  # box determinants to Eq. (4); gradient coefficient [7/81, 10/81]
+myb66fpb-mg0n0l  # real frequency
+myb48uzb-vn3u81  # Eq. (7): behaviour at the corner
+myb4d9bb-yxgwbd  # Eq. (7): the corner limit
+myb4d9tu-bx3ag1  # Eq. (7): four-sign sum
+mybhplkb-peryr4  # one function for both integrals
+mybihdys-3n99sy  # all plane waves
+myblk14d-43zymj  # exchange term as exchange part of a determinant's interaction energy
+mybl7565-sxmqwp  # Slater-Condon rules
+mybk8g5q-71j1gs  # first-order perturbation theory, Hermitian matrices
+mybkmwm0-txx7vy  # regulators
+mybkqbxl-pnq9uj  # regulators: the ends of the interval
+mybkskoi-xe65lp  # regulators: which intervals occur
+mybk61ol-cbirjj  # bare Coulomb
+myboh404-ui2ndi  # filled determinant is the ground state without interaction; first-order energy
+mybo279j-tjdu6t  # both inner limits exist
+mybobmjk-vfdj6m  # regulator theorem for the Eq. (4) integral itself
+myborkd4-7agp1l  # no regulator at any stage; 10/81
+myboieca-9skpfl  # end values for every regulator
+mybok3b9-8g6dj6  # rates for Yukawa
+mybox29j-xsayfi  # regulator dependence of arXiv:2602.00237v1, about its transcribed formulas
+mybomg9w-i38hd8  # witness file (Sonnet swarm 16 W16)
+mybomhmx-7qo3pw  # witness file (Sonnet swarm 16 W16)
+mybph1j7-wzwiio  # wave vector first at fixed screening; no uniform convergence (round 17, Z17C)
+mybpj704-5o0jvv  # real-space cutoffs as regulators (round 17, Z17B)
+mybplmig-5vf3ec  # the quartic series (round 17, Z17B)
+mybq5bjk-ki7qoh  # box determinants for a general continuous bounded regulator (round 17, Z17A)
+mybqac1q-p3pa5r  # box determinants for the cutoffs; quartic box series (round 17, Z17E)
+mybqlnck-7vce79  # non-interacting ground state and first-order energy with all plane waves (round 17, Z17D)

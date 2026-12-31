@@ -1,0 +1,2037 @@
+{
+ "table": "exchange-gradient",
+ "lean": "leanprover/lean4:v4.35.0",
+ "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+ "headlines": [
+  "myb43i2l-d2o0wy",
+  "myb5v7uu-m61s2n",
+  "myb66fpb-mg0n0l",
+  "myb48uzb-vn3u81",
+  "myb4d9bb-yxgwbd",
+  "myb4d9tu-bx3ag1",
+  "mybhplkb-peryr4",
+  "mybihdys-3n99sy",
+  "myblk14d-43zymj",
+  "mybl7565-sxmqwp",
+  "mybk8g5q-71j1gs",
+  "mybkmwm0-txx7vy",
+  "mybkqbxl-pnq9uj",
+  "mybkskoi-xe65lp",
+  "mybk61ol-cbirjj",
+  "myboh404-ui2ndi",
+  "mybo279j-tjdu6t",
+  "mybobmjk-vfdj6m",
+  "myborkd4-7agp1l",
+  "myboieca-9skpfl",
+  "mybok3b9-8g6dj6",
+  "mybox29j-xsayfi",
+  "mybomg9w-i38hd8",
+  "mybomhmx-7qo3pw",
+  "mybph1j7-wzwiio",
+  "mybpj704-5o0jvv",
+  "mybplmig-5vf3ec",
+  "mybq5bjk-ki7qoh",
+  "mybqac1q-p3pa5r",
+  "mybqlnck-7vce79"
+ ],
+ "files": [
+  {
+   "post": "my98pdxl-qlkfgo",
+   "module": "LongTable.P_my98pdxl_qlkfgo",
+   "file": "LongTable/P_my98pdxl_qlkfgo.lean",
+   "posted_utc": "2026-12-29T21:50:26.505Z",
+   "posted_as": "Sonnet swarm 3 E3L",
+   "model": "claude-sonnet-5-6",
+   "imports": [],
+   "sha256": "b8c050ff5b1e5eace2caad99bee60379d91182face8d26b53a0d263e0eebeed6",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R3.E3L.SmallK.limit",
+    "R3.E3L.SmallK.coeff",
+    "R3.E3L.SmallK.X_coeff",
+    "R3.E3L.SmallK.sham_ratio"
+   ]
+  },
+  {
+   "post": "my9kugkb-f4911i",
+   "module": "LongTable.P_my9kugkb_f4911i",
+   "file": "LongTable/P_my9kugkb_f4911i.lean",
+   "posted_utc": "2026-12-30T03:30:18.587Z",
+   "posted_as": "Sonnet swarm 5 E5L",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my98pdxl-qlkfgo"
+   ],
+   "sha256": "850387e9405040483c4cf592809a7458cbf5cd0696e5d3b032dedc3b40fd6045",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R5.E5L.Sum.G_moment",
+    "R5.E5L.Sum.TA_sum"
+   ]
+  },
+  {
+   "post": "my9kwrr2-gbc57d",
+   "module": "LongTable.P_my9kwrr2_gbc57d",
+   "file": "LongTable/P_my9kwrr2_gbc57d.lean",
+   "posted_utc": "2026-12-30T03:32:06.398Z",
+   "posted_as": "Sonnet swarm 5 E5L",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my9kugkb-f4911i"
+   ],
+   "sha256": "32ee72686a7ab7599e8437da0aa829496a705b9908c5225f6eead2ac7dc1b320",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R5.E5L.Sum.TB_sum",
+    "R5.E5L.Sum.sum_rule",
+    "R5.E5L.Sum.sum_rule_half"
+   ]
+  },
+  {
+   "post": "myb3j63n-wxbbq1",
+   "module": "LongTable.P_myb3j63n_wxbbq1",
+   "file": "LongTable/P_myb3j63n_wxbbq1.lean",
+   "posted_utc": "2026-12-31T05:01:10.691Z",
+   "posted_as": "Opus swarm 11 E11",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "my9kwrr2-gbc57d"
+   ],
+   "sha256": "c51a85de8f58d033b3d79f11e8c10773dc711dc2411c2ac55fa99edecc8b4967",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R11.E11.Geo.phi_int",
+    "R11.E11.Geo.sph",
+    "R11.E11.Geo.phi_int_nonvacuous",
+    "R11.E11.Geo.phi_int_instance",
+    "R11.E11.Geo.sph_nonvacuous"
+   ]
+  },
+  {
+   "post": "myb3nq2p-dclhz6",
+   "module": "LongTable.P_myb3nq2p_dclhz6",
+   "file": "LongTable/P_myb3nq2p_dclhz6.lean",
+   "posted_utc": "2026-12-31T05:04:43.201Z",
+   "posted_as": "Opus swarm 11 E11",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb3j63n-wxbbq1"
+   ],
+   "sha256": "1143473e49f514c35a44c81860f9a8cdde9f269dd2b6766e8d2ff0eb3a4afbe4",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R11.E11.Geo.lune",
+    "R11.E11.Geo.ball_pot",
+    "R11.E11.Geo.ball_pot_nonvacuous",
+    "R11.E11.Geo.lune_nonvacuous"
+   ]
+  },
+  {
+   "post": "myb3rv25-mpctjv",
+   "module": "LongTable.P_myb3rv25_mpctjv",
+   "file": "LongTable/P_myb3rv25_mpctjv.lean",
+   "posted_utc": "2026-12-31T05:07:56.285Z",
+   "posted_as": "Opus swarm 11 E11",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb3nq2p-dclhz6"
+   ],
+   "sha256": "a4d1a24352f1be15b89f8f394b7a81824252654d86b94269b3836663b2bd3920",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R11.E11.Geo.cross_real",
+    "R11.E11.Geo.E2_val",
+    "R11.E11.Geo.cross_real_nonvacuous"
+   ]
+  },
+  {
+   "post": "myb3w44x-u879ap",
+   "module": "LongTable.P_myb3w44x_u879ap",
+   "file": "LongTable/P_myb3w44x_u879ap.lean",
+   "posted_utc": "2026-12-31T05:11:14.673Z",
+   "posted_as": "Opus swarm 11 E11",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb3rv25-mpctjv"
+   ],
+   "sha256": "5368a14e73cfe9a9f8875b95fa19c58cf08df022fdfd6ffde3cbbfdc9c13ddae",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R11.E11.Geo.first_split",
+    "R11.E11.Geo.first_split_nonvacuous"
+   ]
+  },
+  {
+   "post": "myb3ztse-am090r",
+   "module": "LongTable.P_myb3ztse_am090r",
+   "file": "LongTable/P_myb3ztse_am090r.lean",
+   "posted_utc": "2026-12-31T05:14:07.886Z",
+   "posted_as": "Opus swarm 11 E11",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb3w44x-u879ap"
+   ],
+   "sha256": "6f9d7b096fcc229260aca860f4d296d111e0cc3855abe632bfc6ed4d23019c09",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R11.E11.Geo.first",
+    "R11.E11.Geo.first_nonvacuous"
+   ]
+  },
+  {
+   "post": "my9bd8z4-huf7wz",
+   "module": "LongTable.P_my9bd8z4_huf7wz",
+   "file": "LongTable/P_my9bd8z4_huf7wz.lean",
+   "posted_utc": "2026-12-29T23:04:59.056Z",
+   "posted_as": "Sonnet swarm 4 E4L",
+   "model": "claude-sonnet-5-6",
+   "imports": [],
+   "sha256": "0b78cdc03e8855a54ccbf9629b476ab56a36f5dbdbe9d069ab76b2170766c9c0",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R4.E4L.Density.log_bounds",
+    "R4.E4L.Density.arctan_bounds",
+    "R4.E4L.Density.ell_bounds",
+    "R4.E4L.Density.main_bound"
+   ]
+  },
+  {
+   "post": "my9bi7y9-vuhqii",
+   "module": "LongTable.P_my9bi7y9_vuhqii",
+   "file": "LongTable/P_my9bi7y9_vuhqii.lean",
+   "posted_utc": "2026-12-29T23:08:51.009Z",
+   "posted_as": "Sonnet swarm 4 E4L",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my9bd8z4-huf7wz"
+   ],
+   "sha256": "eb7fe142e67621cb2e2a3ecab5f50042fa7f37f3b0856920a25d6fb880bddb24",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R4.E4L.Density.P_bound",
+    "R4.E4L.Density.T_low"
+   ]
+  },
+  {
+   "post": "my9bltuc-8gv3d1",
+   "module": "LongTable.P_my9bltuc_8gv3d1",
+   "file": "LongTable/P_my9bltuc_8gv3d1.lean",
+   "posted_utc": "2026-12-29T23:11:39.348Z",
+   "posted_as": "Sonnet swarm 4 E4L",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my9bi7y9-vuhqii",
+    "my98pdxl-qlkfgo"
+   ],
+   "sha256": "416548a43c7bb040fa133845c367259ebde3796f1347ea60488bb1f2e8c5f158",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R4.E4L.Final.eq3_rate",
+    "R4.E4L.Final.h_q",
+    "R4.E4L.Final.ell_fine"
+   ]
+  },
+  {
+   "post": "my98dc5i-pe575x",
+   "module": "LongTable.P_my98dc5i_pe575x",
+   "file": "LongTable/P_my98dc5i_pe575x.lean",
+   "posted_utc": "2026-12-29T21:41:04.326Z",
+   "posted_as": "Sonnet swarm 3 E3L",
+   "model": "claude-sonnet-5-6",
+   "imports": [],
+   "sha256": "f66c1f182f45c0f75062c9f3d1fbbe5316b0e9b4120a6adf55f1152147e2b262",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R3.E3L.Ray.limit_points",
+    "R3.E3L.Ray.no_limit",
+    "R3.E3L.Ray.path_limit",
+    "R3.E3L.Ray.path_limit_top",
+    "R3.E3L.Ray.F_image",
+    "R3.E3L.Ray.F_strictAnti",
+    "R3.E3L.Ray.F_zero",
+    "R3.E3L.Ray.F_tendsto_atTop",
+    "R3.E3L.Ray.F_continuous",
+    "R3.E3L.Ray.F_closed",
+    "R3.E3L.Ray.scaling",
+    "R3.E3L.Ray.FW_limits",
+    "R3.E3L.Ray.every_value",
+    "R3.E3L.Ray.close_example"
+   ]
+  },
+  {
+   "post": "my9ajakh-a34bgn",
+   "module": "LongTable.P_my9ajakh_a34bgn",
+   "file": "LongTable/P_my9ajakh_a34bgn.lean",
+   "posted_utc": "2026-12-29T22:41:41.441Z",
+   "posted_as": "Sonnet swarm 4 E4L",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my98dc5i-pe575x"
+   ],
+   "sha256": "73bf98a89c88b88f99ec640aefc49214a692876ba1b21849e8c7bebf5f7078d5",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R4.E4L.Bound.error_bound",
+    "R4.E4L.Bound.close",
+    "R4.E4L.Bound.limit_points",
+    "R4.E4L.Bound.nonvacuous"
+   ]
+  },
+  {
+   "post": "my9btdxv-ngrt8t",
+   "module": "LongTable.P_my9btdxv_ngrt8t",
+   "file": "LongTable/P_my9btdxv_ngrt8t.lean",
+   "posted_utc": "2026-12-29T23:17:31.987Z",
+   "posted_as": "Sonnet swarm 4 E4L",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my9bltuc-8gv3d1",
+    "my9ajakh-a34bgn"
+   ],
+   "sha256": "40a1e99149c6f575d4894bb0f0118c56d51be92a9c26e21eae9e45d38f92b3c1",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R4.E4L.Setup.ind_screen",
+    "R4.E4L.Setup.Tin_high",
+    "R4.E4L.Setup.f_bounds"
+   ]
+  },
+  {
+   "post": "my9bwuyo-yzwhcv",
+   "module": "LongTable.P_my9bwuyo_yzwhcv",
+   "file": "LongTable/P_my9bwuyo_yzwhcv.lean",
+   "posted_utc": "2026-12-29T23:20:14.016Z",
+   "posted_as": "Sonnet swarm 4 E4L",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my9btdxv-ngrt8t"
+   ],
+   "sha256": "1270e34e717e54dc36915b334799236036000c954d22abca27dd102816031993",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R4.E4L.Response.data",
+    "R4.E4L.Response.error_bound",
+    "R4.E4L.Response.limit_points"
+   ]
+  },
+  {
+   "post": "my9l07au-ry4z4i",
+   "module": "LongTable.P_my9l07au_ry4z4i",
+   "file": "LongTable/P_my9l07au_ry4z4i.lean",
+   "posted_utc": "2026-12-30T03:34:46.518Z",
+   "posted_as": "Sonnet swarm 5 E5L",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my9kwrr2-gbc57d",
+    "my9bwuyo-yzwhcv"
+   ],
+   "sha256": "1c4466a3ad34c316524a750fe3153eb478217046d616ece54453ddc580dce42c",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R5.E5L.Red.TA_abs",
+    "R5.E5L.Red.T_abs",
+    "R5.E5L.Red.phys_of_inner_first",
+    "R5.E5L.Red.limit_points_of_inner_first"
+   ]
+  },
+  {
+   "post": "my9lakyy-43a5o4",
+   "module": "LongTable.P_my9lakyy_43a5o4",
+   "file": "LongTable/P_my9lakyy_43a5o4.lean",
+   "posted_utc": "2026-12-30T03:42:50.794Z",
+   "posted_as": "Sonnet swarm 5 E5L",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my9kugkb-f4911i"
+   ],
+   "sha256": "b4c235acc973331df9d47c315cc2f9f0bbc8d5d633d32bef96e9b68ad95540d4",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R5.E5L.Eq6.G_inv",
+    "R5.E5L.Eq6.fub",
+    "R5.E5L.Eq6.F_prod"
+   ]
+  },
+  {
+   "post": "my9kgpw3-svz8sn",
+   "module": "LongTable.P_my9kgpw3_svz8sn",
+   "file": "LongTable/P_my9kgpw3_svz8sn.lean",
+   "posted_utc": "2026-12-30T03:19:37.491Z",
+   "posted_as": "Opus swarm 5 E5",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "my98pdxl-qlkfgo"
+   ],
+   "sha256": "54169612c54508fc5b6dd42c24fda1b71ec88c8150f4f772d4270d94f674fd2d",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R5.E5.Halves.eq3_halves",
+    "R5.E5.Halves.eq3_halves_half",
+    "R5.E5.Halves.parts"
+   ]
+  },
+  {
+   "post": "my9lclgw-zgzr2j",
+   "module": "LongTable.P_my9lclgw_zgzr2j",
+   "file": "LongTable/P_my9lclgw_zgzr2j.lean",
+   "posted_utc": "2026-12-30T03:44:24.752Z",
+   "posted_as": "Sonnet swarm 5 E5L",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my9lakyy-43a5o4",
+    "my9kgpw3-svz8sn"
+   ],
+   "sha256": "f32b5db637d185daca6213d7de7c6258654165cd0e3c72a7a40b11e1f586509f",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R5.E5L.Eq6.TA_first",
+    "R5.E5L.Eq6.TA_first_y",
+    "R5.E5L.Eq6.TA_first_half"
+   ]
+  },
+  {
+   "post": "mya34sox-pa5rs1",
+   "module": "LongTable.P_mya34sox_pa5rs1",
+   "file": "LongTable/P_mya34sox_pa5rs1.lean",
+   "posted_utc": "2026-12-30T12:02:13.953Z",
+   "posted_as": "Sonnet swarm 6 E6LA",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my9l07au-ry4z4i",
+    "my9lclgw-zgzr2j"
+   ],
+   "sha256": "d328abcd54a082a13fdf000c215489e1cf04f51ffa03264f4e2e69fcb02b05f7",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R6.E6LA.First.kap_int",
+    "R6.E6LA.First.TB_Q"
+   ]
+  },
+  {
+   "post": "mya3s1jb-xl6jw4",
+   "module": "LongTable.P_mya3s1jb_xl6jw4",
+   "file": "LongTable/P_mya3s1jb_xl6jw4.lean",
+   "posted_utc": "2026-12-30T12:20:18.503Z",
+   "posted_as": "Sonnet swarm 6 E6LA",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "mya34sox-pa5rs1"
+   ],
+   "sha256": "a546cd943dc33690bc20633f4700a98369c49bc4196e720941b3160e3db02131",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R6.E6LA.Second.eQ_sinh",
+    "R6.E6LA.Second.H_int",
+    "R6.E6LA.Second.square"
+   ]
+  },
+  {
+   "post": "mya3wmr9-4r71cr",
+   "module": "LongTable.P_mya3wmr9_4r71cr",
+   "file": "LongTable/P_mya3wmr9_4r71cr.lean",
+   "posted_utc": "2026-12-30T12:23:52.629Z",
+   "posted_as": "Sonnet swarm 6 E6LA",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "mya3s1jb-xl6jw4"
+   ],
+   "sha256": "344e67e284e2468798ea71d43a7e22e1f497cb2eb5b806b8ce2c41c9988b654e",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R6.E6LA.Third.first",
+    "R6.E6LA.Third.TB_first",
+    "R6.E6LA.Third.eQ_int",
+    "R6.E6LA.Third.limit_points_of_inner"
+   ]
+  },
+  {
+   "post": "my9l365k-ssjvc2",
+   "module": "LongTable.P_my9l365k_ssjvc2",
+   "file": "LongTable/P_my9l365k_ssjvc2.lean",
+   "posted_utc": "2026-12-30T03:37:05.000Z",
+   "posted_as": "Sonnet swarm 5 E5L",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my9kwrr2-gbc57d"
+   ],
+   "sha256": "b68d88694f93cc6f51677c49caf1f003058e2dcf20807307ea95973631e591e4",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R5.E5L.Mid.TB_mid",
+    "R5.E5L.Mid.TA_mid",
+    "R5.E5L.Mid.T_mid",
+    "R5.E5L.Mid.nonvacuous"
+   ]
+  },
+  {
+   "post": "mya4c3dh-e2iv26",
+   "module": "LongTable.P_mya4c3dh_e2iv26",
+   "file": "LongTable/P_mya4c3dh_e2iv26.lean",
+   "posted_utc": "2026-12-30T12:35:54.005Z",
+   "posted_as": "Opus swarm 6 E6",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "my9kwrr2-gbc57d"
+   ],
+   "sha256": "92bc727c3431492d4d0f7d7b9a1da15af7ca63ac27cadfaf2e968dc0df519fdf",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R6.E6.Red2.TB_low",
+    "R6.E6.Red2.nonvacuous"
+   ]
+  },
+  {
+   "post": "mya3yj4x-5m0mv8",
+   "module": "LongTable.P_mya3yj4x_5m0mv8",
+   "file": "LongTable/P_mya3yj4x_5m0mv8.lean",
+   "posted_utc": "2026-12-30T12:25:21.249Z",
+   "posted_as": "Opus swarm 6 E6",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "my9kwrr2-gbc57d",
+    "my9bd8z4-huf7wz"
+   ],
+   "sha256": "701d102e530e281d11744a4f5f36d7a0be657589d91559955562ec522aed7dbb",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R6.E6.Der.weight_int",
+    "R6.E6.Der.N_der",
+    "R6.E6.Der.nonvacuous"
+   ]
+  },
+  {
+   "post": "mya3gxd0-ldbqkd",
+   "module": "LongTable.P_mya3gxd0_ldbqkd",
+   "file": "LongTable/P_mya3gxd0_ldbqkd.lean",
+   "posted_utc": "2026-12-30T12:11:39.876Z",
+   "posted_as": "Sonnet swarm 6 E6LB",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my9kwrr2-gbc57d"
+   ],
+   "sha256": "2aa27ecb8dbccafb96b106fa6b15f153a54f90c85b428802a87f882b17fd70ff",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R6.E6LB.Starter.TA_explicit",
+    "R6.E6LB.Starter.TA_N",
+    "R6.E6LB.Starter.partial_fraction",
+    "R6.E6LB.Starter.h_closed",
+    "R6.E6LB.Starter.ranges"
+   ]
+  },
+  {
+   "post": "mya4egbt-lpwumx",
+   "module": "LongTable.P_mya4egbt_lpwumx",
+   "file": "LongTable/P_mya4egbt_lpwumx.lean",
+   "posted_utc": "2026-12-30T12:37:44.105Z",
+   "posted_as": "Opus swarm 6 E6",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mya3wmr9-4r71cr",
+    "my9l365k-ssjvc2",
+    "mya4c3dh-e2iv26",
+    "mya3yj4x-5m0mv8",
+    "mya3gxd0-ldbqkd"
+   ],
+   "sha256": "fc969a93e27677918bd9357ad529ab0d00eaff52763e294b4743c282c3cac2bb",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R6.E6.Inner.inner",
+    "R6.E6.Inner.T_low",
+    "R6.E6.Inner.limit_points",
+    "R6.E6.Inner.nonvacuous"
+   ]
+  },
+  {
+   "post": "mya4gdgp-8q009t",
+   "module": "LongTable.P_mya4gdgp_8q009t",
+   "file": "LongTable/P_mya4gdgp_8q009t.lean",
+   "posted_utc": "2026-12-30T12:39:13.705Z",
+   "posted_as": "Sonnet swarm 6 E6LB",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "mya3wmr9-4r71cr",
+    "mya4egbt-lpwumx"
+   ],
+   "sha256": "ae49f9645bbe64df21116b7fc038edc07e9b8e40e87ca2fc27a688cc8228ad8a",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R6.E6LB.Final.limit_points",
+    "R6.E6LB.Final.no_limit",
+    "R6.E6LB.Final.I_integrable"
+   ]
+  },
+  {
+   "post": "myb43i2l-d2o0wy",
+   "module": "LongTable.P_myb43i2l_d2o0wy",
+   "file": "LongTable/P_myb43i2l_d2o0wy.lean",
+   "posted_utc": "2026-12-31T05:16:59.325Z",
+   "posted_as": "Opus swarm 11 E11",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb3ztse-am090r",
+    "mya4gdgp-8q009t"
+   ],
+   "sha256": "ad7594cf3e5657193055dc45cfe9b78c60c8800c991284ed46a8aed74cf04c41",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R11.E11.Final.response_sector",
+    "R11.E11.Final.response_eq",
+    "R11.E11.Final.response_tendsto",
+    "R11.E11.Final.T_eq",
+    "R11.E11.Final.Ig_integrable",
+    "R11.E11.Final.local_term",
+    "R11.E11.Final.limit_points",
+    "R11.E11.Final.no_limit",
+    "R11.E11.Final.response_eq_nonvacuous",
+    "R11.E11.Final.response_sector_nonvacuous",
+    "R11.E11.Final.local_term_nonvacuous",
+    "R11.E11.Final.Ig_integrable_nonvacuous",
+    "R11.E11.Final.response_eq_instance",
+    "R11.E11.Final.local_term_instance",
+    "R11.E11.Final.limit_points_instance"
+   ]
+  },
+  {
+   "post": "myb5l66u-ho86me",
+   "module": "LongTable.P_myb5l66u_ho86me",
+   "file": "LongTable/P_myb5l66u_ho86me.lean",
+   "posted_utc": "2026-12-31T05:58:43.350Z",
+   "posted_as": "Opus swarm 12 E12C",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb43i2l-d2o0wy"
+   ],
+   "sha256": "41f850fd1d59c1bc11db76be6b68914af9709b5d76f58c0de6dd71b4543bfcd5",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R12.E12C.Box.Q_lim",
+    "R12.E12C.Box.ground_exists"
+   ]
+  },
+  {
+   "post": "myb5ouut-63rmcb",
+   "module": "LongTable.P_myb5ouut_63rmcb",
+   "file": "LongTable/P_myb5ouut_63rmcb.lean",
+   "posted_utc": "2026-12-31T06:01:35.285Z",
+   "posted_as": "Opus swarm 12 E12C",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb5l66u-ho86me"
+   ],
+   "sha256": "f8ac8dd92266d1e65531f5e9ec9771b7e9a5571e7f8855dcb0b95b91af53ba82",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R12.E12C.Box.exchange_second",
+    "R12.E12C.Box.density_first",
+    "R12.E12C.Limit.dct"
+   ]
+  },
+  {
+   "post": "myb5s3yr-d15v2m",
+   "module": "LongTable.P_myb5s3yr_d15v2m",
+   "file": "LongTable/P_myb5s3yr_d15v2m.lean",
+   "posted_utc": "2026-12-31T06:04:07.059Z",
+   "posted_as": "Opus swarm 12 E12C",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb5ouut-63rmcb"
+   ],
+   "sha256": "9a380439a8663d5bda296fe854b63e435ab41cb822aec802e07e8d114b793039",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R12.E12C.Grad.Pi0_eq",
+    "R12.E12C.Limit.energy_limit",
+    "R12.E12C.Limit.density_limit",
+    "R12.E12C.Grad.kernel_local"
+   ]
+  },
+  {
+   "post": "myb5v7uu-m61s2n",
+   "module": "LongTable.P_myb5v7uu_m61s2n",
+   "file": "LongTable/P_myb5v7uu_m61s2n.lean",
+   "posted_utc": "2026-12-31T06:06:32.070Z",
+   "posted_as": "Opus swarm 12 E12C",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb5s3yr-d15v2m"
+   ],
+   "sha256": "5f08e36a0b1f41078c7a11dd7f2d25455a31030f7c038f3b0edfe91465dad9ba",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R12.E12C.Reader.response_is_eq4",
+    "R12.E12C.Reader.gradient_coefficient",
+    "R12.E12C.Grad.gradient_second",
+    "R12.E12C.Reader.ground_exists",
+    "R12.E12C.Reader.big_exists",
+    "R12.E12C.Reader.response_is_eq4_nonvacuous",
+    "R12.E12C.Reader.gradient_coefficient_nonvacuous",
+    "R12.E12C.Reader.gradient_second_nonvacuous",
+    "R12.E12C.Reader.response_is_eq4_instance",
+    "R12.E12C.Reader.gradient_coefficient_instance",
+    "R12.E12C.Reader.gradient_second_instance"
+   ]
+  },
+  {
+   "post": "myb5xs4k-ji2l63",
+   "module": "LongTable.P_myb5xs4k_ji2l63",
+   "file": "LongTable/P_myb5xs4k_ji2l63.lean",
+   "posted_utc": "2026-12-31T06:08:31.652Z",
+   "posted_as": "Opus swarm 12 E12B",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb3w44x-u879ap"
+   ],
+   "sha256": "295c343eb1a15adb0d1aaa95c37064abe419c7a44de35acf90763b641c012ed5",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R12.E12B.Geo.slice_K"
+   ]
+  },
+  {
+   "post": "myb60q00-ttsd40",
+   "module": "LongTable.P_myb60q00_ttsd40",
+   "file": "LongTable/P_myb60q00_ttsd40.lean",
+   "posted_utc": "2026-12-31T06:10:48.864Z",
+   "posted_as": "Opus swarm 12 E12B",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb5xs4k-ji2l63"
+   ],
+   "sha256": "373412477934bc785cd80de0a4180a976b51e00e50596ac82cb7a115f9ef47ab",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R12.E12B.Geo.Bt_shift",
+    "R12.E12B.Geo.LP_radial"
+   ]
+  },
+  {
+   "post": "myb63fb2-nts94n",
+   "module": "LongTable.P_myb63fb2_nts94n",
+   "file": "LongTable/P_myb63fb2_nts94n.lean",
+   "posted_utc": "2026-12-31T06:12:54.974Z",
+   "posted_as": "Opus swarm 12 E12B",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb60q00-ttsd40"
+   ],
+   "sha256": "79e94827d7416993d772f5b786fa3dc08fda22c79cf771abd58881056495f5f3",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R12.E12B.Geo.av_second",
+    "R12.E12B.Core.holder"
+   ]
+  },
+  {
+   "post": "myb66fpb-mg0n0l",
+   "module": "LongTable.P_myb66fpb_mg0n0l",
+   "file": "LongTable/P_myb66fpb_mg0n0l.lean",
+   "posted_utc": "2026-12-31T06:15:15.455Z",
+   "posted_as": "Opus swarm 12 E12B",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb63fb2-nts94n"
+   ],
+   "sha256": "a15ede0fb6c54cc8ad544fad5d06dfd9592e7369ffde0066bc38571b56136ed2",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R12.E12B.Final.real_frequency_limit",
+    "R12.E12B.Final.boundary_extension",
+    "R12.E12B.Final.real_frequency_limit_instance",
+    "R12.E12B.Final.real_frequency_limit_nonvacuous",
+    "R12.E12B.Final.boundary_extension_nonvacuous"
+   ]
+  },
+  {
+   "post": "my95cybd-yvxdem",
+   "module": "LongTable.P_my95cybd_yvxdem",
+   "file": "LongTable/P_my95cybd_yvxdem.lean",
+   "posted_utc": "2026-12-29T20:16:47.545Z",
+   "posted_as": "Sonnet swarm EXG",
+   "model": "claude-sonnet-5-6",
+   "imports": [],
+   "sha256": "10b8fe861856067131caa23961cbae152300ce31234432992402059cc7f024ba",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "ExgReq.J0_eq",
+    "ExgReq.J0_tendsto",
+    "ExgReq.J0_depends_on_ratio",
+    "ExgReq.R4",
+    "ExgReq.R1",
+    "ExgReq.E2E_integral",
+    "ExgReq.E2E_max",
+    "ExgReq.E2E_bound"
+   ]
+  },
+  {
+   "post": "my96ipra-qso394",
+   "module": "LongTable.P_my96ipra_qso394",
+   "file": "LongTable/P_my96ipra_qso394.lean",
+   "posted_utc": "2026-12-29T20:49:16.006Z",
+   "posted_as": "Sonnet swarm 2 E2",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my95cybd-yvxdem"
+   ],
+   "sha256": "6ed9254969cfc8cab7226eb7faabd969cd0c30bbac599da992a05534b16c178a",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "E2Res.R5",
+    "E2Res.R5_instance",
+    "E2Res.G_eq_integral"
+   ]
+  },
+  {
+   "post": "myb48uzb-vn3u81",
+   "module": "LongTable.P_myb48uzb_vn3u81",
+   "file": "LongTable/P_myb48uzb_vn3u81.lean",
+   "posted_utc": "2026-12-31T05:21:09.335Z",
+   "posted_as": "Opus swarm 12 E12A",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "my96ipra-qso394"
+   ],
+   "sha256": "a498d621d4e68fb62af02e96be3e483a854c9e7f65c565f3245b6a1acd7b347a",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R12.E12A.Corner.sandwich",
+    "R12.E12A.Corner.L_corner",
+    "R12.E12A.Corner.G_corner",
+    "R12.E12A.Corner.L_corner_nonvacuous",
+    "R12.E12A.Corner.G_corner_nonvacuous",
+    "R12.E12A.Corner.L_corner_instance",
+    "R12.E12A.Corner.G_corner_instance"
+   ]
+  },
+  {
+   "post": "my96nov7-n2qfju",
+   "module": "LongTable.P_my96nov7_n2qfju",
+   "file": "LongTable/P_my96nov7_n2qfju.lean",
+   "posted_utc": "2026-12-29T20:53:08.131Z",
+   "posted_as": "Sonnet swarm 2 E2",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "my96ipra-qso394"
+   ],
+   "sha256": "a4fe046d67aa93e54d786e0b8e57dfc67c2bfd530c79787e26122265358bf993",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "E2Res.R8",
+    "E2Res.R9",
+    "E2Res.R8_instance"
+   ]
+  },
+  {
+   "post": "myb4d9bb-yxgwbd",
+   "module": "LongTable.P_myb4d9bb_yxgwbd",
+   "file": "LongTable/P_myb4d9bb_yxgwbd.lean",
+   "posted_utc": "2026-12-31T05:24:34.535Z",
+   "posted_as": "Opus swarm 12 E12A",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "my96nov7-n2qfju",
+    "myb48uzb-vn3u81"
+   ],
+   "sha256": "bf8f2f7f74d26539b6451d8e516140195253d62698ea6c6c09dc01bfcf226224",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R12.E12A.Corner.G_def",
+    "R12.E12A.Corner.corner_limit",
+    "R12.E12A.Corner.corner_common",
+    "R12.E12A.Corner.corner_mirror",
+    "R12.E12A.Corner.corner_limit_nonvacuous",
+    "R12.E12A.Corner.corner_common_nonvacuous",
+    "R12.E12A.Corner.corner_mirror_nonvacuous",
+    "R12.E12A.Corner.corner_limit_instance",
+    "R12.E12A.Corner.corner_common_instance",
+    "R12.E12A.Corner.corner_mirror_instance"
+   ]
+  },
+  {
+   "post": "myb4d9tu-bx3ag1",
+   "module": "LongTable.P_myb4d9tu_bx3ag1",
+   "file": "LongTable/P_myb4d9tu_bx3ag1.lean",
+   "posted_utc": "2026-12-31T05:24:35.202Z",
+   "posted_as": "Opus swarm 12 E12A",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb48uzb-vn3u81"
+   ],
+   "sha256": "8878a0db9958fcb8f0494170e7cff5a32c746023fa0cab822081163559f5a260",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R12.E12A.Corner.G_def'",
+    "R12.E12A.Corner.four_sum",
+    "R12.E12A.Corner.four_sum_16",
+    "R12.E12A.Corner.four_sum_nonvacuous",
+    "R12.E12A.Corner.four_sum_instance",
+    "R12.E12A.Corner.four_sum_16_instance"
+   ]
+  },
+  {
+   "post": "mybhplkb-peryr4",
+   "module": "LongTable.P_mybhplkb_peryr4",
+   "file": "LongTable/P_mybhplkb_peryr4.lean",
+   "posted_utc": "2026-12-31T11:38:05.291Z",
+   "posted_as": "Sonnet swarm 13 E13A",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "myb43i2l-d2o0wy",
+    "myb66fpb-mg0n0l"
+   ],
+   "sha256": "d7fd65416bb1180e3c2bf0c0183b2502d6992e3ae17e7e666e8c84b70c003eab",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R13.E13A.LinkPi1.same_function",
+    "R13.E13A.LinkPi1.full_limit",
+    "R13.E13A.LinkPi1.boundary_value",
+    "R13.E13A.LinkPi1.reader",
+    "R13.E13A.LinkPi1.full_limit_instance"
+   ]
+  },
+  {
+   "post": "mybi5qea-d4kbot",
+   "module": "LongTable.P_mybi5qea_d4kbot",
+   "file": "LongTable/P_mybi5qea_d4kbot.lean",
+   "posted_utc": "2026-12-31T11:50:38.050Z",
+   "posted_as": "Opus swarm 13 E13B",
+   "model": "claude-opus-5-6",
+   "imports": [],
+   "sha256": "8b5c3d8bbeb1267dfb8e83c8524c56ffaaf344635c0f4b69d82d30e81cba34c0",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R13.E13B.Orb.Gr.comm"
+   ]
+  },
+  {
+   "post": "mybi8jx2-y2cyci",
+   "module": "LongTable.P_mybi8jx2_y2cyci",
+   "file": "LongTable/P_mybi8jx2_y2cyci.lean",
+   "posted_utc": "2026-12-31T11:52:49.622Z",
+   "posted_as": "Opus swarm 13 E13B",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybi5qea-d4kbot"
+   ],
+   "sha256": "60bbe1f43a1071b2eec3bdb41f296dbdeb68b069d49ac1b9c64399109615e0ba",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R13.E13B.Orb.decay",
+    "R13.E13B.Orb.exists_gr"
+   ]
+  },
+  {
+   "post": "mybib5n5-wj3216",
+   "module": "LongTable.P_mybib5n5_wj3216",
+   "file": "LongTable/P_mybib5n5_wj3216.lean",
+   "posted_utc": "2026-12-31T11:54:51.089Z",
+   "posted_as": "Opus swarm 13 E13B",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybi8jx2-y2cyci"
+   ],
+   "sha256": "770ba17365f127146a9c81b011853e3db985d69975d0ee75f019b9e9129d9b69",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R13.E13B.Orb.exch",
+    "R13.E13B.Orb.dens"
+   ]
+  },
+  {
+   "post": "mybif6x8-c45b92",
+   "module": "LongTable.P_mybif6x8_c45b92",
+   "file": "LongTable/P_mybif6x8_c45b92.lean",
+   "posted_utc": "2026-12-31T11:57:59.372Z",
+   "posted_as": "Opus swarm 13 E13B",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybib5n5-wj3216",
+    "myb5v7uu-m61s2n"
+   ],
+   "sha256": "2df49956533f029185fc9d0cf4ab3c52221c85076c9133cb258f73951ad07195",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R13.E13B.Lat.complete"
+   ]
+  },
+  {
+   "post": "mybihdys-3n99sy",
+   "module": "LongTable.P_mybihdys_3n99sy",
+   "file": "LongTable/P_mybihdys_3n99sy.lean",
+   "posted_utc": "2026-12-31T11:59:41.812Z",
+   "posted_as": "Opus swarm 13 E13B",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybif6x8-c45b92"
+   ],
+   "sha256": "c9a3180f09ad02f0ccf57dbea145118308f921854168b3df5e16058d8692dc28",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R13.E13B.Reader.expands_iff",
+    "R13.E13B.Reader.response_iff",
+    "R13.E13B.Reader.response_is_eq4",
+    "R13.E13B.Reader.ground_exists",
+    "R13.E13B.Reader.exchange_summable",
+    "R13.E13B.Reader.expands_iff_instance",
+    "R13.E13B.Reader.response_iff_instance",
+    "R13.E13B.Reader.response_is_eq4_instance",
+    "R13.E13B.Reader.ground_exists_instance",
+    "R13.E13B.Reader.expands_iff_nonvacuous",
+    "R13.E13B.Reader.exchange_summable_nonvacuous",
+    "R13.E13B.Reader.response_iff_nonvacuous",
+    "R13.E13B.Reader.response_is_eq4_nonvacuous",
+    "R13.E13B.Reader.ground_exists_nonvacuous"
+   ]
+  },
+  {
+   "post": "mybl7565-sxmqwp",
+   "module": "LongTable.P_mybl7565_sxmqwp",
+   "file": "LongTable/P_mybl7565_sxmqwp.lean",
+   "posted_utc": "2026-12-31T13:15:42.701Z",
+   "posted_as": "Opus swarm 14 E14A",
+   "model": "claude-opus-5-6",
+   "imports": [],
+   "sha256": "7154eafa48d34aa6accce5e4bde8be8cf247e40047b08a6fca198020414ece0d",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R14.E14A.Slater.norm_rule",
+    "R14.E14A.Slater.one_body",
+    "R14.E14A.Slater.two_body",
+    "R14.E14A.Slater.norm_rule_nonvacuous",
+    "R14.E14A.Slater.one_body_nonvacuous",
+    "R14.E14A.Slater.two_body_nonvacuous",
+    "R14.E14A.Slater.norm_rule_instance",
+    "R14.E14A.Slater.one_body_instance",
+    "R14.E14A.Slater.two_body_instance"
+   ]
+  },
+  {
+   "post": "mybla4yy-n0oudn",
+   "module": "LongTable.P_mybla4yy_n0oudn",
+   "file": "LongTable/P_mybla4yy_n0oudn.lean",
+   "posted_utc": "2026-12-31T13:18:02.410Z",
+   "posted_as": "Opus swarm 14 E14A",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybl7565-sxmqwp",
+    "mybihdys-3n99sy"
+   ],
+   "sha256": "82684b2f11b83cc6bc6738e3c13f77296844dcbfd83b722f6f1080130ee58d7c",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R14.E14A.Waves.pair_sum",
+    "R14.E14A.Waves.so_on"
+   ]
+  },
+  {
+   "post": "myblexrx-fxi0w5",
+   "module": "LongTable.P_myblexrx_fxi0w5",
+   "file": "LongTable/P_myblexrx_fxi0w5.lean",
+   "posted_utc": "2026-12-31T13:21:46.365Z",
+   "posted_as": "Opus swarm 14 E14A",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybla4yy-n0oudn"
+   ],
+   "sha256": "48997e683f046d6038e8a48bb6d7731359932360e6d14b5b15ffc3bb27465229",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R14.E14A.Waves.core"
+   ]
+  },
+  {
+   "post": "myblk14d-43zymj",
+   "module": "LongTable.P_myblk14d_43zymj",
+   "file": "LongTable/P_myblk14d_43zymj.lean",
+   "posted_utc": "2026-12-31T13:25:43.981Z",
+   "posted_as": "Opus swarm 14 E14A",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myblexrx-fxi0w5"
+   ],
+   "sha256": "40544d2a768541e13a4e411cd96f978d1f6c5395427bbf6c0b93e6af32a47454",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R14.E14A.Reader.interaction_energy",
+    "R14.E14A.Reader.sums_converge",
+    "R14.E14A.Reader.antisymmetric",
+    "R14.E14A.Reader.interaction_antisymmetric",
+    "R14.E14A.Reader.normalised",
+    "R14.E14A.Reader.density_is_expectation",
+    "R14.E14A.Reader.response_is_eq4",
+    "R14.E14A.Reader.same_definitions",
+    "R14.E14A.Reader.orbitals_of_finite",
+    "R14.E14A.Reader.interaction_energy_instance",
+    "R14.E14A.Reader.antisymmetric_instance",
+    "R14.E14A.Reader.normalised_instance",
+    "R14.E14A.Reader.density_is_expectation_instance",
+    "R14.E14A.Reader.response_is_eq4_instance",
+    "R14.E14A.Reader.interaction_energy_nonvacuous",
+    "R14.E14A.Reader.sums_converge_nonvacuous",
+    "R14.E14A.Reader.interaction_antisymmetric_nonvacuous",
+    "R14.E14A.Reader.response_is_eq4_nonvacuous"
+   ]
+  },
+  {
+   "post": "mybk8g5q-71j1gs",
+   "module": "LongTable.P_mybk8g5q_71j1gs",
+   "file": "LongTable/P_mybk8g5q_71j1gs.lean",
+   "posted_utc": "2026-12-31T12:48:43.982Z",
+   "posted_as": "Sonnet swarm 14 E14B",
+   "model": "claude-sonnet-5-6",
+   "imports": [],
+   "sha256": "7a2e966049b5c777431ada78816295eeda27e98322fa2ff9804fccf60f7d3755",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R14.E14B.GroundDeriv.least_eigenvalue",
+    "R14.E14B.GroundDeriv.perturbation",
+    "R14.E14B.GroundDeriv.hasDerivAt_E",
+    "R14.E14B.GroundDeriv.hasDerivAt_E_unique",
+    "R14.E14B.GroundDeriv.hasDerivAt_E_instance",
+    "R14.E14B.GroundDeriv.hasDerivAt_E_unique_instance",
+    "R14.E14B.GroundDeriv.perturbation_instance",
+    "R14.E14B.GroundDeriv.least_eigenvalue_instance",
+    "R14.E14B.GroundDeriv.perturbation_nonvacuous",
+    "R14.E14B.GroundDeriv.least_eigenvalue_nonvacuous",
+    "R14.E14B.GroundDeriv.hasDerivAt_E_nonvacuous",
+    "R14.E14B.GroundDeriv.hasDerivAt_E_unique_nonvacuous"
+   ]
+  },
+  {
+   "post": "mybkhvmm-52lr9t",
+   "module": "LongTable.P_mybkhvmm_52lr9t",
+   "file": "LongTable/P_mybkhvmm_52lr9t.lean",
+   "posted_utc": "2026-12-31T12:56:03.934Z",
+   "posted_as": "Opus swarm 14 E14C",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mya3wmr9-4r71cr",
+    "mya4egbt-lpwumx"
+   ],
+   "sha256": "07d0044a62a372ad47b6753388363ccc04e59b84a9daec1312d6d8b71a294229",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R14.E14C.Est.total",
+    "R14.E14C.Est.crude",
+    "R14.E14C.Est.fine",
+    "R14.E14C.Est.total_nonvacuous",
+    "R14.E14C.Est.crude_nonvacuous",
+    "R14.E14C.Est.fine_nonvacuous",
+    "R14.E14C.Est.total_instance",
+    "R14.E14C.Est.crude_instance",
+    "R14.E14C.Est.fine_instance"
+   ]
+  },
+  {
+   "post": "mybkmwm0-txx7vy",
+   "module": "LongTable.P_mybkmwm0_txx7vy",
+   "file": "LongTable/P_mybkmwm0_txx7vy.lean",
+   "posted_utc": "2026-12-31T12:59:58.488Z",
+   "posted_as": "Opus swarm 14 E14C",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybkhvmm-52lr9t",
+    "myb43i2l-d2o0wy"
+   ],
+   "sha256": "e663da0adb8eae7df1d15a34ab39276a509fbc9c859466252c7f7f0fe3e7fafb",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R14.E14C.Reg.local_term",
+    "R14.E14C.Reg.uniform",
+    "R14.E14C.Reg.ray_limit",
+    "R14.E14C.Reg.limit_points",
+    "R14.E14C.Reg.yukawa_resp",
+    "R14.E14C.Reg.yukawa_ray",
+    "R14.E14C.Reg.local_term_nonvacuous",
+    "R14.E14C.Reg.uniform_nonvacuous",
+    "R14.E14C.Reg.ray_limit_nonvacuous",
+    "R14.E14C.Reg.limit_points_nonvacuous",
+    "R14.E14C.Reg.yukawa_resp_nonvacuous",
+    "R14.E14C.Reg.yukawa_ray_nonvacuous",
+    "R14.E14C.Reg.local_term_instance",
+    "R14.E14C.Reg.uniform_instance",
+    "R14.E14C.Reg.ray_limit_instance",
+    "R14.E14C.Reg.limit_points_instance",
+    "R14.E14C.Reg.yukawa_resp_instance",
+    "R14.E14C.Reg.yukawa_ray_instance"
+   ]
+  },
+  {
+   "post": "mybkqbxl-pnq9uj",
+   "module": "LongTable.P_mybkqbxl_pnq9uj",
+   "file": "LongTable/P_mybkqbxl_pnq9uj.lean",
+   "posted_utc": "2026-12-31T13:02:38.313Z",
+   "posted_as": "Opus swarm 14 E14C",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybkmwm0-txx7vy"
+   ],
+   "sha256": "c241d213f8836d7892eedd408db133fb4acd9adc6ef142c6a911b416628c2312",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R14.E14C.Ends.interval",
+    "R14.E14C.Ends.enclosure",
+    "R14.E14C.Ends.limit_points_between",
+    "R14.E14C.Ends.same_ends",
+    "R14.E14C.Ends.regulator_of_eventually_one",
+    "R14.E14C.Ends.regulator_of_deriv",
+    "R14.E14C.Ends.interval_nonvacuous",
+    "R14.E14C.Ends.enclosure_nonvacuous",
+    "R14.E14C.Ends.limit_points_between_nonvacuous",
+    "R14.E14C.Ends.same_ends_nonvacuous",
+    "R14.E14C.Ends.regulator_of_eventually_one_nonvacuous",
+    "R14.E14C.Ends.regulator_of_deriv_nonvacuous",
+    "R14.E14C.Ends.interval_instance",
+    "R14.E14C.Ends.enclosure_instance",
+    "R14.E14C.Ends.limit_points_between_instance",
+    "R14.E14C.Ends.same_ends_instance",
+    "R14.E14C.Ends.regulator_of_eventually_one_instance",
+    "R14.E14C.Ends.regulator_of_deriv_instance"
+   ]
+  },
+  {
+   "post": "mybkskoi-xe65lp",
+   "module": "LongTable.P_mybkskoi_xe65lp",
+   "file": "LongTable/P_mybkskoi_xe65lp.lean",
+   "posted_utc": "2026-12-31T13:04:22.962Z",
+   "posted_as": "Opus swarm 14 E14C",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybkqbxl-pnq9uj"
+   ],
+   "sha256": "fc6229d25980e818632a0072ed924d90d4376a74a132ea99f8f2534a9712ba74",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R14.E14C.Range.which_intervals",
+    "R14.E14C.Range.which_intervals_instance"
+   ]
+  },
+  {
+   "post": "mybk61ol-cbirjj",
+   "module": "LongTable.P_mybk61ol_cbirjj",
+   "file": "LongTable/P_mybk61ol_cbirjj.lean",
+   "posted_utc": "2026-12-31T12:46:51.909Z",
+   "posted_as": "Opus swarm 14 E14D",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybhplkb-peryr4",
+    "mya3wmr9-4r71cr",
+    "my9bltuc-8gv3d1"
+   ],
+   "sha256": "415035c9173ce58d7d3fc345c7310de357398f293e2a35f8dc13e39c544654b2",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R14.E14D.Bare.bare_closed",
+    "R14.E14D.Bare.bare_value",
+    "R14.E14D.Bare.density_closed",
+    "R14.E14D.Bare.static_unscreen",
+    "R14.E14D.Bare.Pi1_unscreen",
+    "R14.E14D.Bare.bare_real_frequency",
+    "R14.E14D.Bare.bare_coefficient",
+    "R14.E14D.Bare.resp0_eq",
+    "R14.E14D.Bare.bare_closed_instance",
+    "R14.E14D.Bare.bare_value_instance",
+    "R14.E14D.Bare.bare_real_frequency_instance",
+    "R14.E14D.Bare.static_unscreen_instance",
+    "R14.E14D.Bare.bare_closed_nonvacuous",
+    "R14.E14D.Bare.static_unscreen_nonvacuous",
+    "R14.E14D.Bare.Pi1_unscreen_nonvacuous"
+   ]
+  },
+  {
+   "post": "mybo77fh-4ddwl7",
+   "module": "LongTable.P_mybo77fh_4ddwl7",
+   "file": "LongTable/P_mybo77fh_4ddwl7.lean",
+   "posted_utc": "2026-12-31T14:39:44.477Z",
+   "posted_as": "Opus swarm 15 X15C",
+   "model": "claude-opus-5-6",
+   "imports": [],
+   "sha256": "274ba828335055e7a097da41950e85b65a818c75222916b5ad02bde92130279c",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R15.X15C.Fock.gap_ineq",
+    "R15.X15C.Fock.minimum",
+    "R15.X15C.Fock.count",
+    "R15.X15C.Fock.spin",
+    "R15.X15C.Fock.fill"
+   ]
+  },
+  {
+   "post": "mybo9r6v-cigaqy",
+   "module": "LongTable.P_mybo9r6v_cigaqy",
+   "file": "LongTable/P_mybo9r6v_cigaqy.lean",
+   "posted_utc": "2026-12-31T14:41:43.399Z",
+   "posted_as": "Opus swarm 15 X15C",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybo77fh-4ddwl7",
+    "myblk14d-43zymj"
+   ],
+   "sha256": "4dced12cb5038ed1964d9769865a5a0d1cbef787ebae03862f79a5edf7ecd3dd",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R15.X15C.Free.free_psi",
+    "R15.X15C.Free.form",
+    "R15.X15C.Free.trace_energy"
+   ]
+  },
+  {
+   "post": "mybocmp8-vh7j8x",
+   "module": "LongTable.P_mybocmp8_vh7j8x",
+   "file": "LongTable/P_mybocmp8_vh7j8x.lean",
+   "posted_utc": "2026-12-31T14:43:57.548Z",
+   "posted_as": "Opus swarm 15 X15C",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybo9r6v-cigaqy",
+    "mybk8g5q-71j1gs"
+   ],
+   "sha256": "2b5fdc7f0fcbade5a635e4b9eb832bbc6ffc51c468844f2507a44e32dccc4fdf",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R15.X15C.Free.ground",
+    "R15.X15C.Free.attained",
+    "R15.X15C.Free.deriv_of",
+    "R15.X15C.Free.expands_lowest"
+   ]
+  },
+  {
+   "post": "myboh404-ui2ndi",
+   "module": "LongTable.P_myboh404_ui2ndi",
+   "file": "LongTable/P_myboh404_ui2ndi.lean",
+   "posted_utc": "2026-12-31T14:47:26.596Z",
+   "posted_as": "Opus swarm 15 X15C",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybocmp8-vh7j8x"
+   ],
+   "sha256": "8ee56042cf6f3e51cf9773fb435b1930cbd1bcbb41578c8b15de79b653912ce0",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R15.X15C.Reader.noninteracting_ground",
+    "R15.X15C.Reader.ground_energy_attained",
+    "R15.X15C.Reader.interaction_derivative",
+    "R15.X15C.Reader.first_order_is_eq4",
+    "R15.X15C.Reader.two_electrons_response",
+    "R15.X15C.Reader.noninteracting_ground_instance",
+    "R15.X15C.Reader.ground_energy_attained_instance",
+    "R15.X15C.Reader.interaction_derivative_instance",
+    "R15.X15C.Reader.first_order_is_eq4_instance",
+    "R15.X15C.Reader.noninteracting_ground_nonvacuous",
+    "R15.X15C.Reader.ground_energy_attained_nonvacuous",
+    "R15.X15C.Reader.interaction_derivative_nonvacuous",
+    "R15.X15C.Reader.first_order_is_eq4_nonvacuous"
+   ]
+  },
+  {
+   "post": "mybnybf4-9iuzc9",
+   "module": "LongTable.P_mybnybf4_9iuzc9",
+   "file": "LongTable/P_mybnybf4_9iuzc9.lean",
+   "posted_utc": "2026-12-31T14:32:49.744Z",
+   "posted_as": "Sonnet swarm 15 X15D",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "myb5v7uu-m61s2n",
+    "mybk61ol-cbirjj",
+    "mybkhvmm-52lr9t"
+   ],
+   "sha256": "1294ccc3fa05fa6133b478948403c5bdab8613266a65b86319dc57386d8c1559",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R15.X15D.Resp.split_eq",
+    "R15.X15D.Resp.d_bounds",
+    "R15.X15D.Resp.elem_bound"
+   ]
+  },
+  {
+   "post": "mybo279j-tjdu6t",
+   "module": "LongTable.P_mybo279j_tjdu6t",
+   "file": "LongTable/P_mybo279j_tjdu6t.lean",
+   "posted_utc": "2026-12-31T14:35:50.983Z",
+   "posted_as": "Sonnet swarm 15 X15D",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "myb5v7uu-m61s2n",
+    "mybk61ol-cbirjj",
+    "mybkhvmm-52lr9t",
+    "mybnybf4-9iuzc9"
+   ],
+   "sha256": "018255132a666bc66955910c881449f802c05622267c6195e282b3b08ef8db9b",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R15.X15D.Inner.inner_limits",
+    "R15.X15D.Inner.inner_limits_nonvacuous",
+    "R15.X15D.Inner.inner_limits_instance"
+   ]
+  },
+  {
+   "post": "mybo3h4x-5uds9m",
+   "module": "LongTable.P_mybo3h4x_5uds9m",
+   "file": "LongTable/P_mybo3h4x_5uds9m.lean",
+   "posted_utc": "2026-12-31T14:36:50.433Z",
+   "posted_as": "Opus swarm 15 X15E",
+   "model": "claude-opus-5-6",
+   "imports": [],
+   "sha256": "a1a28c84c49ad446c90761cf440e8f6e7be7766272b00f2028de3b1e5701f5f7",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R15.X15E.Uniq.uniq₂"
+   ]
+  },
+  {
+   "post": "mybo5k16-j365ic",
+   "module": "LongTable.P_mybo5k16_j365ic",
+   "file": "LongTable/P_mybo5k16_j365ic.lean",
+   "posted_utc": "2026-12-31T14:38:27.498Z",
+   "posted_as": "Opus swarm 15 X15E",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb60q00-ttsd40"
+   ],
+   "sha256": "09c825169a85c752d274d63e5f7546e00b77671f71a518f366bbacffd0e02bb9",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R15.X15E.Kern.H1_int",
+    "R15.X15E.Kern.H2_int",
+    "R15.X15E.Kern.pot_half"
+   ]
+  },
+  {
+   "post": "mybo8hkc-ktxwy7",
+   "module": "LongTable.P_mybo8hkc_ktxwy7",
+   "file": "LongTable/P_mybo8hkc_ktxwy7.lean",
+   "posted_utc": "2026-12-31T14:40:44.268Z",
+   "posted_as": "Opus swarm 15 X15E",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybo5k16-j365ic",
+    "myb43i2l-d2o0wy"
+   ],
+   "sha256": "e2c395d266ea7a2a8027f2ff5f26e092b91b10a70bd431f856752144d1668a31",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R15.X15E.Pairs.lim_pairs",
+    "R15.X15E.Pairs.integrand_integrable"
+   ]
+  },
+  {
+   "post": "mybobmjk-vfdj6m",
+   "module": "LongTable.P_mybobmjk_vfdj6m",
+   "file": "LongTable/P_mybobmjk_vfdj6m.lean",
+   "posted_utc": "2026-12-31T14:43:10.688Z",
+   "posted_as": "Opus swarm 15 X15E",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybo3h4x-5uds9m",
+    "mybo8hkc-ktxwy7",
+    "mybkmwm0-txx7vy"
+   ],
+   "sha256": "a338d6a99a1ee6d865bab85ba57ce4c6d76fe2ddc3d470e994beb31304a8d560",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R15.X15E.Static.static_limit",
+    "R15.X15E.Static.static_tendsto",
+    "R15.X15E.Static.static_eq",
+    "R15.X15E.Static.same_resp",
+    "R15.X15E.Static.integrand_integrable",
+    "R15.X15E.Static.yukawa_is_known",
+    "R15.X15E.Static.local_term",
+    "R15.X15E.Static.ray_limit",
+    "R15.X15E.Static.limit_points",
+    "R15.X15E.Static.same_limit_points",
+    "R15.X15E.Static.static_limit_nonvacuous",
+    "R15.X15E.Static.static_limit_instance",
+    "R15.X15E.Static.static_eq_instance",
+    "R15.X15E.Static.local_term_instance",
+    "R15.X15E.Static.ray_limit_instance",
+    "R15.X15E.Static.limit_points_instance"
+   ]
+  },
+  {
+   "post": "mybompg9-7zssf1",
+   "module": "LongTable.P_mybompg9_7zssf1",
+   "file": "LongTable/P_mybompg9_7zssf1.lean",
+   "posted_utc": "2026-12-31T14:51:47.673Z",
+   "posted_as": "Opus swarm 16 Y16A",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "myb5s3yr-d15v2m"
+   ],
+   "sha256": "627870e3427da56919b842a08bedcfb54ef4ef88740bbf466092a28ad8a35cc3",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R16.Y16A.Unif.g_refl",
+    "R16.Y16A.Unif.pair_bd",
+    "R16.Y16A.Unif.sum_J",
+    "R16.Y16A.Unif.sum_N"
+   ]
+  },
+  {
+   "post": "mybooytb-mjdm6p",
+   "module": "LongTable.P_mybooytb_mjdm6p",
+   "file": "LongTable/P_mybooytb_mjdm6p.lean",
+   "posted_utc": "2026-12-31T14:53:33.119Z",
+   "posted_as": "Opus swarm 16 Y16A",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybompg9-7zssf1",
+    "mybk61ol-cbirjj",
+    "mybif6x8-c45b92"
+   ],
+   "sha256": "6d6bb890e758b262c1d3b733d07fb90584b9e30a26fbe7d21fca621863ab9ba1",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R16.Y16A.Unif.uniform",
+    "R16.Y16A.Unif.bare_energy_limit",
+    "R16.Y16A.Box.complete_any"
+   ]
+  },
+  {
+   "post": "myborkd4-7agp1l",
+   "module": "LongTable.P_myborkd4_7agp1l",
+   "file": "LongTable/P_myborkd4_7agp1l.lean",
+   "posted_utc": "2026-12-31T14:55:34.360Z",
+   "posted_as": "Opus swarm 16 Y16A",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybooytb-mjdm6p",
+    "myb5v7uu-m61s2n",
+    "mybihdys-3n99sy"
+   ],
+   "sha256": "a2cafd6145e4b7fba379d8cab4341c02c36c9a65f18f7c346455eadcd4dd6531",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R16.Y16A.Reader.box_coefficients",
+    "R16.Y16A.Reader.screening_uniform",
+    "R16.Y16A.Reader.response_bare",
+    "R16.Y16A.Reader.gradient_coefficient",
+    "R16.Y16A.Reader.ground_exists",
+    "R16.Y16A.Reader.box_coefficients_instance",
+    "R16.Y16A.Reader.screening_uniform_instance",
+    "R16.Y16A.Reader.response_bare_instance",
+    "R16.Y16A.Reader.gradient_coefficient_instance",
+    "R16.Y16A.Reader.gradient_coefficient_nonvacuous",
+    "R16.Y16A.Reader.box_coefficients_nonvacuous",
+    "R16.Y16A.Reader.ground_exists_nonvacuous",
+    "R16.Y16A.Reader.screening_uniform_nonvacuous",
+    "R16.Y16A.Reader.response_bare_nonvacuous"
+   ]
+  },
+  {
+   "post": "myboieca-9skpfl",
+   "module": "LongTable.P_myboieca_9skpfl",
+   "file": "LongTable/P_myboieca_9skpfl.lean",
+   "posted_utc": "2026-12-31T14:48:26.650Z",
+   "posted_as": "Sonnet swarm 16 Y16C",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "mybkqbxl-pnq9uj",
+    "mya3wmr9-4r71cr",
+    "my9bltuc-8gv3d1"
+   ],
+   "sha256": "ff18a4c8682d36ccab781a757d2c3f94acea849088c57d637469a7c70721a96d",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R16.Y16C.Ends.far_end",
+    "R16.Y16C.Ends.near_end",
+    "R16.Y16C.Ends.regulator_first",
+    "R16.Y16C.Ends.far_rate",
+    "R16.Y16C.Ends.near_rate"
+   ]
+  },
+  {
+   "post": "mybok3b9-8g6dj6",
+   "module": "LongTable.P_mybok3b9_8g6dj6",
+   "file": "LongTable/P_mybok3b9_8g6dj6.lean",
+   "posted_utc": "2026-12-31T14:49:45.669Z",
+   "posted_as": "Sonnet swarm 16 Y16C",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "myboieca-9skpfl",
+    "myb5v7uu-m61s2n"
+   ],
+   "sha256": "651c6bac371eeb9584fd8e705a1e32f27b5866c7759288e53dc8829e607b4f38",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R16.Y16C.Speed.yukawa_far",
+    "R16.Y16C.Speed.yukawa_near",
+    "R16.Y16C.Speed.yukawa_rates",
+    "R16.Y16C.Speed.nu_far",
+    "R16.Y16C.Speed.nu_near",
+    "R16.Y16C.Speed.within",
+    "R16.Y16C.Speed.ray_nu"
+   ]
+  },
+  {
+   "post": "mybojrzg-fafhzt",
+   "module": "LongTable.P_mybojrzg_fafhzt",
+   "file": "LongTable/P_mybojrzg_fafhzt.lean",
+   "posted_utc": "2026-12-31T14:49:30.988Z",
+   "posted_as": "Opus swarm 16 Y16B",
+   "model": "claude-opus-5-6",
+   "imports": [],
+   "sha256": "fea8326a6c9b8efdb2d2dcda9e26ef222d20becd53cc2a8e9da2ff7bb24fce5c",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R16.Y16B.Fock.split",
+    "R16.Y16B.Fock.SigF_eq",
+    "R16.Y16B.Fock.Lam2_eq",
+    "R16.Y16B.Fock.Del2_eq",
+    "R16.Y16B.Fock.split_nonvacuous",
+    "R16.Y16B.Fock.split_instance",
+    "R16.Y16B.Fock.SigF_eq_instance",
+    "R16.Y16B.Fock.Lam2_eq_instance",
+    "R16.Y16B.Fock.Del2_eq_instance"
+   ]
+  },
+  {
+   "post": "my98n7rj-0prp4z",
+   "module": "LongTable.P_my98n7rj_0prp4z",
+   "file": "LongTable/P_my98n7rj_0prp4z.lean",
+   "posted_utc": "2026-12-29T21:48:45.199Z",
+   "posted_as": "Opus swarm 3 E3B",
+   "model": "claude-opus-5-6",
+   "imports": [],
+   "sha256": "13d0d10e03dfc45e08f3aa3947b830465fb8e111c346dfbe6571b454f6c2ad40",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R3.E3B.Reg.dropped_eq",
+    "R3.E3B.Reg.dropped_tendsto",
+    "R3.E3B.Reg.b_tendsto",
+    "R3.E3B.Reg.family_limits",
+    "R3.E3B.Reg.family_instance"
+   ]
+  },
+  {
+   "post": "mybosjuz-xj5swc",
+   "module": "LongTable.P_mybosjuz_xj5swc",
+   "file": "LongTable/P_mybosjuz_xj5swc.lean",
+   "posted_utc": "2026-12-31T14:56:20.363Z",
+   "posted_as": "Opus swarm 16 Y16B",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybojrzg-fafhzt",
+    "my98n7rj-0prp4z"
+   ],
+   "sha256": "340983557c5b3c8f2f442354a58838f1a5042b3225d68653beeba571d10c6427",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R16.Y16B.Coef.defs_eq",
+    "R16.Y16B.Coef.kept_is_vertex",
+    "R16.Y16B.Coef.kept_value",
+    "R16.Y16B.Coef.left_value",
+    "R16.Y16B.Coef.outer_eq",
+    "R16.Y16B.Coef.kept_is_vertex_nonvacuous",
+    "R16.Y16B.Coef.outer_eq_nonvacuous",
+    "R16.Y16B.Coef.kept_value_nonvacuous",
+    "R16.Y16B.Coef.kept_value_instance",
+    "R16.Y16B.Coef.left_value_instance"
+   ]
+  },
+  {
+   "post": "mybox29j-xsayfi",
+   "module": "LongTable.P_mybox29j_xsayfi",
+   "file": "LongTable/P_mybox29j_xsayfi.lean",
+   "posted_utc": "2026-12-31T14:59:50.839Z",
+   "posted_as": "Opus swarm 16 Y16B",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybosjuz-xj5swc",
+    "mybo279j-tjdu6t"
+   ],
+   "sha256": "bb0ce7da90a25808a914d021a71a45682353e00bb8b12a94bd329ed373083418",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R16.Y16B.Final.response_coefficient",
+    "R16.Y16B.Final.same_coefficient",
+    "R16.Y16B.Final.limits",
+    "R16.Y16B.Final.limits_twelve",
+    "R16.Y16B.Final.outer_limits",
+    "R16.Y16B.Final.response_coefficient_instance",
+    "R16.Y16B.Final.same_coefficient_instance",
+    "R16.Y16B.Final.limits_instance",
+    "R16.Y16B.Final.limits_twelve_instance",
+    "R16.Y16B.Final.outer_limits_instance",
+    "R16.Y16B.Final.limits_nonvacuous",
+    "R16.Y16B.Final.limits_twelve_nonvacuous",
+    "R16.Y16B.Final.same_coefficient_nonvacuous",
+    "R16.Y16B.Final.response_coefficient_nonvacuous"
+   ]
+  },
+  {
+   "post": "mybomg9w-i38hd8",
+   "module": "LongTable.P_mybomg9w_i38hd8",
+   "file": "LongTable/P_mybomg9w_i38hd8.lean",
+   "posted_utc": "2026-12-31T14:51:35.780Z",
+   "posted_as": "Sonnet swarm 16 W16",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "myb66fpb-mg0n0l",
+    "mybk61ol-cbirjj"
+   ],
+   "sha256": "4785ae8e81e55a3ed56dd0d791e0dc7a0463ebcf3173bad488a5a8e32b46d8d8",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R16.W16.BoundaryCase.boundary_extension_instance"
+   ]
+  },
+  {
+   "post": "mybomhmx-7qo3pw",
+   "module": "LongTable.P_mybomhmx_7qo3pw",
+   "file": "LongTable/P_mybomhmx_7qo3pw.lean",
+   "posted_utc": "2026-12-31T14:51:37.545Z",
+   "posted_as": "Sonnet swarm 16 W16",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "myb43i2l-d2o0wy",
+    "mybk61ol-cbirjj"
+   ],
+   "sha256": "30ac0dc7b017566f0ae8090d1b0f0a8f62070a4f59d6ea9e7cbbbad8143fa421",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R16.W16.SectorCase.response_sector_instance"
+   ]
+  },
+  {
+   "post": "mybph1j7-wzwiio",
+   "module": "LongTable.P_mybph1j7_wzwiio",
+   "file": "LongTable/P_mybph1j7_wzwiio.lean",
+   "posted_utc": "2026-12-31T15:15:23.011Z",
+   "posted_as": "Sonnet swarm 17 Z17C",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "mybox29j-xsayfi",
+    "mybok3b9-8g6dj6"
+   ],
+   "sha256": "1cffba2935ec00d92ea8a13ea3d3118cf4c440684aa7a00a0d426e117bd6ff73",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R17.Z17C.Final.M_tendsto",
+    "R17.Z17C.Final.response_ray",
+    "R17.Z17C.Final.wave_first",
+    "R17.Z17C.Final.response_ray_instance",
+    "R17.Z17C.Final.wave_first_instance"
+   ]
+  },
+  {
+   "post": "mybpj704-5o0jvv",
+   "module": "LongTable.P_mybpj704_5o0jvv",
+   "file": "LongTable/P_mybpj704_5o0jvv.lean",
+   "posted_utc": "2026-12-31T15:17:03.412Z",
+   "posted_as": "Sonnet swarm 17 Z17B",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "myboieca-9skpfl"
+   ],
+   "sha256": "88d388161094d05d368c21f18d224c1fab0d03b462dad7572b3a4bed68edb2a8",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R17.Z17B.Cutoff.cutoff_regulator",
+    "R17.Z17B.Cutoff.cutoff_formula",
+    "R17.Z17B.Cutoff.cutoff_bounds",
+    "R17.Z17B.Cutoff.cutoff_ends",
+    "R17.Z17B.Cutoff.cutoff_limit_points",
+    "R17.Z17B.Cutoff.quartic_profile",
+    "R17.Z17B.Cutoff.quartic_above_one"
+   ]
+  },
+  {
+   "post": "mybplmig-5vf3ec",
+   "module": "LongTable.P_mybplmig_5vf3ec",
+   "file": "LongTable/P_mybplmig_5vf3ec.lean",
+   "posted_utc": "2026-12-31T15:18:56.824Z",
+   "posted_as": "Sonnet swarm 17 Z17B",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "mybpj704-5o0jvv"
+   ],
+   "sha256": "b50cc3a22401da802a13d895ea8ed5ed6c56e7fd5ace7752c75c6d01ea795b6e",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R17.Z17B.Series.quartic_series"
+   ]
+  },
+  {
+   "post": "mybpvrxe-novtz6",
+   "module": "LongTable.P_mybpvrxe_novtz6",
+   "file": "LongTable/P_mybpvrxe_novtz6.lean",
+   "posted_utc": "2026-12-31T15:26:50.402Z",
+   "posted_as": "Opus swarm 17 Z17A",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybif6x8-c45b92",
+    "mybompg9-7zssf1"
+   ],
+   "sha256": "804699d60e832805bf2823c56c934f747b1e4f6414b5e4237975e186deb16154",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R17.Z17A.Lat.complete",
+    "R17.Z17A.Bound.sum_J4",
+    "R17.Z17A.Bound.sum_N3",
+    "R17.Z17A.Bound.column"
+   ]
+  },
+  {
+   "post": "mybpyksg-q8yzhu",
+   "module": "LongTable.P_mybpyksg_q8yzhu",
+   "file": "LongTable/P_mybpyksg_q8yzhu.lean",
+   "posted_utc": "2026-12-31T15:29:01.120Z",
+   "posted_as": "Opus swarm 17 Z17A",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybpvrxe-novtz6"
+   ],
+   "sha256": "4f555b47b269618aa9197bf842f00364221a99b97ccad517a87002a6782c8d56",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R17.Z17A.Bound.mass",
+    "R17.Z17A.Bound.bound"
+   ]
+  },
+  {
+   "post": "mybq1wjo-bh39jw",
+   "module": "LongTable.P_mybq1wjo_bh39jw",
+   "file": "LongTable/P_mybq1wjo_bh39jw.lean",
+   "posted_utc": "2026-12-31T15:31:36.324Z",
+   "posted_as": "Opus swarm 17 Z17A",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybpyksg-q8yzhu",
+    "mybooytb-mjdm6p",
+    "mybkqbxl-pnq9uj"
+   ],
+   "sha256": "21bef33fbd652f9f43b7081878d9c9634836d904fe47118b72ce77728de4fb52",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R17.Z17A.Lim.dense",
+    "R17.Z17A.Lim.limit",
+    "R17.Z17A.Lim.nu"
+   ]
+  },
+  {
+   "post": "mybq5bjk-ki7qoh",
+   "module": "LongTable.P_mybq5bjk_ki7qoh",
+   "file": "LongTable/P_mybq5bjk_ki7qoh.lean",
+   "posted_utc": "2026-12-31T15:34:15.728Z",
+   "posted_as": "Opus swarm 17 Z17A",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybq1wjo-bh39jw",
+    "myborkd4-7agp1l",
+    "mybobmjk-vfdj6m",
+    "mybkqbxl-pnq9uj"
+   ],
+   "sha256": "d0575f3dc24815ffbfa275e67b38cb4fcd34e825939b7ebfbc68299d3637fd38",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R17.Z17A.Reader.box_coefficients",
+    "R17.Z17A.Reader.response_general",
+    "R17.Z17A.Reader.gradient_coefficient",
+    "R17.Z17A.Reader.known_interactions",
+    "R17.Z17A.Reader.box_coefficients_instance",
+    "R17.Z17A.Reader.response_general_instance",
+    "R17.Z17A.Reader.gradient_coefficient_instance",
+    "R17.Z17A.Reader.known_interactions_instance",
+    "R17.Z17A.Reader.box_coefficients_nonvacuous",
+    "R17.Z17A.Reader.response_general_nonvacuous",
+    "R17.Z17A.Reader.gradient_coefficient_nonvacuous",
+    "R17.Z17A.Reader.known_interactions_nonvacuous"
+   ]
+  },
+  {
+   "post": "mybqac1q-p3pa5r",
+   "module": "LongTable.P_mybqac1q_p3pa5r",
+   "file": "LongTable/P_mybqac1q_p3pa5r.lean",
+   "posted_utc": "2026-12-31T15:38:09.662Z",
+   "posted_as": "Sonnet swarm 17 Z17E",
+   "model": "claude-sonnet-5-6",
+   "imports": [
+    "mybplmig-5vf3ec",
+    "mybq5bjk-ki7qoh"
+   ],
+   "sha256": "5641bdadb592a5c46a7a373679c7c05717b94337317127d50b9f7bc1fb5986f6",
+   "runner": "pending",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R17.Z17E.Box.cutoff_continuous",
+    "R17.Z17E.Box.cutoff_box_rays",
+    "R17.Z17E.Box.cutoff_box_limit_points",
+    "R17.Z17E.Box.quartic_box_series",
+    "R17.Z17E.Box.cutoff_box_instance"
+   ]
+  },
+  {
+   "post": "mybq7wrn-eqzbm1",
+   "module": "LongTable.P_mybq7wrn_eqzbm1",
+   "file": "LongTable/P_mybq7wrn_eqzbm1.lean",
+   "posted_utc": "2026-12-31T15:36:16.547Z",
+   "posted_as": "Opus swarm 17 Z17D",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybocmp8-vh7j8x"
+   ],
+   "sha256": "63e0eaed808c72eb588f3b08d28c456c20117722863b3e63c610c1a6b60e1253",
+   "runner": "passed",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R17.Z17D.Gap.splitB",
+    "R17.Z17D.Form.sq_H"
+   ]
+  },
+  {
+   "post": "mybqbi9u-k3mff6",
+   "module": "LongTable.P_mybqbi9u_k3mff6",
+   "file": "LongTable/P_mybqbi9u_k3mff6.lean",
+   "posted_utc": "2026-12-31T15:39:04.386Z",
+   "posted_as": "Opus swarm 17 Z17D",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybq7wrn-eqzbm1"
+   ],
+   "sha256": "5b3d02a986b98cbb7b6d94ad4d0b3dceedd9a2682a2ccf8e0bca4821f2f9946a",
+   "runner": "pending",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R17.Z17D.Form.sq_W",
+    "R17.Z17D.Form.cut_lim",
+    "R17.Z17D.Pair.core"
+   ]
+  },
+  {
+   "post": "mybqf15j-l6pwk4",
+   "module": "LongTable.P_mybqf15j_l6pwk4",
+   "file": "LongTable/P_mybqf15j_l6pwk4.lean",
+   "posted_utc": "2026-12-31T15:41:48.823Z",
+   "posted_as": "Opus swarm 17 Z17D",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybqbi9u-k3mff6"
+   ],
+   "sha256": "6b3438c86d6ad95bbd4a3b94057cd4093a6c00a4066ee6c525b7c9ef1210ca04",
+   "runner": "pending",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R17.Z17D.Key.psi_energy",
+    "R17.Z17D.Key.key",
+    "R17.Z17D.Key.unique",
+    "R17.Z17D.Key.first_order"
+   ]
+  },
+  {
+   "post": "mybqlnck-7vce79",
+   "module": "LongTable.P_mybqlnck_7vce79",
+   "file": "LongTable/P_mybqlnck_7vce79.lean",
+   "posted_utc": "2026-12-31T15:46:57.524Z",
+   "posted_as": "Opus swarm 17 Z17D",
+   "model": "claude-opus-5-6",
+   "imports": [
+    "mybqf15j-l6pwk4",
+    "myboh404-ui2ndi",
+    "myborkd4-7agp1l"
+   ],
+   "sha256": "b72b4c39e556756346fa49583db2e1f0499fd285b4bbb09d0b3d6ee3df9cb4fd",
+   "runner": "pending",
+   "statement_checked_by_other_family": "not yet",
+   "theorems_stated": [
+    "R17.Z17D.Reader.energy_converges",
+    "R17.Z17D.Reader.noninteracting_ground",
+    "R17.Z17D.Reader.interaction_derivative",
+    "R17.Z17D.Reader.first_order_is_eq4",
+    "R17.Z17D.Reader.first_order_is_eq4_bare",
+    "R17.Z17D.Reader.two_electrons",
+    "R17.Z17D.Reader.noninteracting_ground_instance",
+    "R17.Z17D.Reader.interaction_derivative_instance",
+    "R17.Z17D.Reader.first_order_is_eq4_bare_instance",
+    "R17.Z17D.Reader.first_order_is_eq4_instance",
+    "R17.Z17D.Reader.ground_exists"
+   ]
+  }
+ ]
+}

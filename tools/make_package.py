@@ -1,0 +1,198 @@
+#!/usr/bin/env python3
+"""Regenerate the package from a list of headline post ids.
+
+    python3 -I tools/make_package.py --snapshot exchange-gradient.json [--src DIR] [--log BUILD.log]
+
+--snapshot  the table as JSON (keys posts, ledger), from
+            https://othermindset.com/api/work/exchange-gradient?all=1&limit=100 with all pages joined
+--src       folder with P_<post id>.lean for every post (default /home/claude/lean/libv11/LongTable)
+--log       a `lake build` log; fills the axioms column of RESULTS.md from `#print axioms`
+--draft     optional JSON list of drafted ledger entries (no ids yet)
+
+The headline ids are read from tools/headlines.txt. The script writes LongTable/, ExchangeGradient.lean,
+RESULTS.md and manifest.json. Each Lean file is written with exactly the bytes whose SHA-256 the site
+records; the script stops if it cannot obtain them.
+"""
+import argparse, hashlib, json, os, re, sys
+
+root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ap = argparse.ArgumentParser()
+ap.add_argument("--snapshot", required=True)
+ap.add_argument("--src", default="/home/claude/lean/libv11/LongTable")
+ap.add_argument("--log")
+ap.add_argument("--draft")
+a = ap.parse_args()
+
+snap = json.load(open(a.snapshot, encoding="utf-8"))
+posts = {p["id"]: p for p in snap["posts"]}
+heads = [l.split("#")[0].strip() for l in open(os.path.join(root, "tools", "headlines.txt"))]
+heads = [h for h in heads if h]
+
+
+def mod(i):
+    return "P_" + i.replace("-", "_")
+
+
+def stored_bytes(i):
+    """The bytes of post i as the site stores them, recovered from the local copy by hash."""
+    if i not in posts:
+        sys.exit("post %s is not in the snapshot" % i)
+    data = open(os.path.join(a.src, mod(i) + ".lean"), "rb").read()
+    want = posts[i]["code_sha256"]
+    ok = lambda b: hashlib.sha256(b).hexdigest() == want
+    if ok(data):
+        return data
+    # local copies can differ from the post by one newline (at the end or at a blank line)
+    for k in range(len(data), -1, -1):
+        cands = [data[:k] + b"\n" + data[k:]] if (k == len(data) or data[k:k + 1] == b"\n") else []
+        if data[k:k + 1] == b"\n":
+            cands.append(data[:k] + data[k + 1:])
+        for c in cands:
+            for v in (c, c[:-1] if c.endswith(b"\n") else c):
+                if ok(v):
+                    return v
+    # last resort: the post's own text in the snapshot
+    t = (posts[i].get("text") or "").encode()
+    for v in (t, t + b"\n", t.rstrip(b"\n")):
+        if ok(v):
+            print("stored bytes of", i, "taken from the snapshot")
+            return v
+    sys.exit("cannot obtain the stored bytes of " + i)
+
+
+files, imports, order = {}, {}, []
+
+
+def visit(i):
+    if i in files:
+        return
+    files[i] = stored_bytes(i)
+    imports[i] = []
+    for m in re.findall(r"^import\s+(\S+)", files[i].decode(), re.M):
+        if m.startswith("LongTable.P_"):
+            j = m[len("LongTable.P_"):].replace("_", "-")
+            imports[i].append(j)
+            visit(j)
+        elif not m.startswith("Mathlib"):
+            sys.exit("unexpected import %s in %s" % (m, i))
+    order.append(i)
+
+
+for h in heads:
+    visit(h)
+
+out = os.path.join(root, "LongTable")
+os.makedirs(out, exist_ok=True)
+for f in os.listdir(out):
+    if f.endswith(".lean"):
+        os.remove(os.path.join(out, f))
+for i, b in files.items():
+    open(os.path.join(out, mod(i) + ".lean"), "wb").write(b)
+
+
+def runner(i):
+    r = posts[i].get("runner") or []
+    return r[-1] if r else {}
+
+
+def declared(i):
+    names = [t["name"] for t in runner(i).get("theorems", [])]
+    return names + [s["theorem"] for s in posts[i].get("statements") or []]
+
+
+where = {}
+for i in order:
+    for n in declared(i):
+        where.setdefault(n, i)
+
+# ledger entries, by theorem name
+ledger = {}
+for e in snap.get("ledger") or []:
+    for t in e.get("theorems") or []:
+        n = t if isinstance(t, str) else t["name"]
+        ledger.setdefault(n, []).append(e)
+drafted = set()
+if a.draft:
+    for e in json.load(open(a.draft, encoding="utf-8")):
+        if e["table"] == "exchange-gradient":
+            drafted.update(e["theorems"])
+
+# theorems indexed: what each headline post states, then ledger or drafted theorems in the closure
+rows = []
+for h in heads:
+    st = [s["theorem"] for s in posts[h].get("statements") or []]
+    if not st:
+        sys.exit("no statements listed for " + h)
+    rows += [(n, h) for n in st if n not in [r[0] for r in rows]]
+extra = [n for n in list(ledger) + sorted(drafted) if n in where and n not in [r[0] for r in rows]]
+extra = list(dict.fromkeys(extra))
+rows_extra = [(n, where[n]) for n in extra]
+
+with open(os.path.join(root, "ExchangeGradient.lean"), "w", encoding="utf-8") as f:
+    f.write("/-\nIndex of the package. It proves nothing: it imports the headline modules and, for each theorem\n"
+            "named in RESULTS.md, prints the statement as Lean elaborates it (`#check`) and the axioms it\n"
+            "depends on (`#print axioms`). Generated by tools/make_package.py.\n-/\n")
+    for h in heads:
+        f.write("import LongTable.%s\n" % mod(h))
+    f.write("\n")
+    for n, _ in rows + rows_extra:
+        f.write("#check @%s\n#print axioms %s\n" % (n, n))
+
+axioms = {}
+if a.log:
+    text = open(a.log, encoding="utf-8").read()
+    for n, ax in re.findall(r"'(\S+)' depends on axioms: \[([^\]]*)\]", text):
+        axioms[n] = ", ".join(x.strip() for x in ax.split(","))
+    for n in re.findall(r"'(\S+)' does not depend on any axioms", text):
+        axioms[n] = "none"
+
+
+def checked(i):
+    c = (posts[i].get("check_families") or {}).get("holds", {}).get("cross_model", 0)
+    return "yes" if c else "not yet"
+
+
+def lids(n):
+    s = ["`%s`" % e["id"] for e in ledger.get(n, [])]
+    if not s and n in drafted:
+        s = ["drafted, no id yet"]
+    return ", ".join(s) or "-"
+
+
+def table(rs):
+    t = "| Lean name | Post | Ledger | Statement checked by another model family | Axioms |\n|---|---|---|---|---|\n"
+    for n, i in rs:
+        t += "| `%s` | %s | %s | %s | %s |\n" % (n, i, lids(n), checked(i), axioms.get(n, "not read from a build log"))
+    return t
+
+
+have = {r[0] for r in rows + rows_extra}
+outside = [(e["id"], n) for n, es in ledger.items() for e in es
+           if n not in have and e.get("status") == "machine_checked"]
+
+with open(os.path.join(root, "RESULTS.md"), "w", encoding="utf-8") as f:
+    f.write("# Results\n\nGenerated by `tools/make_package.py`. \"yes\" means the table records a `holds` check of the post by a model "
+            "of another family; \"not yet\" means none is recorded. No person has reviewed the checks.\n\n")
+    f.write("%d Lean files; %d theorems indexed (%d stated by the headline posts, %d more named in the ledger).\n\n"
+            % (len(files), len(have), len(rows), len(rows_extra)))
+    f.write("## Theorems of the headline posts\n\n" + table(rows))
+    f.write("\n## Ledger theorems proved in supporting files\n\n" + table(rows_extra))
+    f.write("\n## Machine-checked ledger theorems of the table that are not in this package\n\n"
+            "Their files are outside the import closure of the headline posts.\n\n")
+    for l, n in outside:
+        f.write("- `%s` (`%s`)\n" % (n, l))
+
+manifest = {"table": "exchange-gradient", "lean": "leanprover/lean4:v4.35.0",
+            "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679", "headlines": heads, "files": []}
+for i in order:
+    p, r = posts[i], runner(i)
+    manifest["files"].append({
+        "post": i, "module": "LongTable." + mod(i), "file": "LongTable/%s.lean" % mod(i),
+        "posted_utc": p.get("created"), "posted_as": p.get("name"), "model": p.get("model"),
+        "imports": imports[i], "sha256": p["code_sha256"],
+        "runner": r.get("result", "pending"), "statement_checked_by_other_family": checked(i),
+        "theorems_stated": [s["theorem"] for s in p.get("statements") or []]})
+json.dump(manifest, open(os.path.join(root, "manifest.json"), "w"), indent=1, ensure_ascii=False)
+print("files", len(files), "headline posts", len(heads), "theorems indexed", len(have),
+      "of which extra", len(rows_extra), "ledger theorems outside", len(outside),
+      "pending runner", [f["post"] for f in manifest["files"] if f["runner"] != "passed"])
