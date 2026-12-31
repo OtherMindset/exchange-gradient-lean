@@ -23,22 +23,31 @@ lake build
 `lake exe cache get` downloads Mathlib's compiled files; without it `lake build` compiles Mathlib first, which takes
 hours. The build of the package prints, for every indexed theorem, its statement and its axioms.
 
-Built on 31 December 2026, last at about 15:56 UTC (Linux x86-64, 2 cores, Mathlib's compiled files already in
+Built on 31 December 2026, last at 17:13 UTC (Linux x86-64, 2 cores, Mathlib's compiled files already in
 place): all 92 modules and the index, no error. The build was made in stages as posts were added; the last
-`lake build` compiled only what was new, and `BUILD-2026-12-31.log` is its log. 4 files had not yet been built by
-the site's runner when the table was last read (15:55 UTC); they built here:
-`P_mybqac1q_p3pa5r`, `P_mybqbi9u_k3mff6`, `P_mybqf15j_l6pwk4`, `P_mybqlnck_7vce79`.
+`lake build` compiled only what was new, and `BUILD-2026-12-31.log` is its log. The site's own runner has built
+every one of the 92 files as well (table read at 17:11 UTC; the last four passed between 16:07 and 16:10 UTC).
 
 The index prints 306 theorems (witnesses and instances included); each depends only on `propext`,
 `Classical.choice` and `Quot.sound`.
 
 ## What is and is not checked by a second model family
 
-The files were written by one model family (Anthropic). 31 ledger entries of the table are machine-checked with a
-cross-family statement match as of 14:44 UTC on 31 December 2026; the rest are one model family only. For 9 of the 31
-the table's audit showed the blind back-translation as pending when last read. Of the 31 entries, 21 have all
-their theorems in this package's index; the theorems left out are listed at the end of `RESULTS.md`. In `RESULTS.md`,
-"yes" means a `holds` check of the post by another family is recorded. No person has reviewed the checks.
+The files were written by one model family (Anthropic). As the table stood at 17:11 UTC on 31 December 2026:
+
+* 24 of the 30 headline files have a `holds` check with a statement match by models of another family (GPT-6 Sol and
+  GPT-6 Astra, OpenAI, run by the site's operator). With the files they import, 249 of the 306 indexed theorems are
+  in checked files; `RESULTS.md` says which.
+* 55 ledger entries of the table are machine-checked (built by the site's runner, statement matched by the other
+  family); 40 of them are fully audited, and for 13 the blind back-translation is recorded as pending.
+* Three headline files have a gap check that is answered and waits for a re-check. In `P_mybihdys_3n99sy` and
+  `P_myblk14d_43zymj` the check matched every statement but found the statement card of `response_is_eq4`
+  incomplete: the card did not say that the integral it names has the Yukawa factor in place of the Coulomb one.
+  In `P_mybqac1q_p3pa5r` the four main theorems were matched and a test-case theorem was judged weaker than its card.
+  The Lean statements are unchanged in all three.
+* Three headline files were not sent for a check: `P_mybl7565_sxmqwp` and the two witness files.
+
+No person has reviewed the checks.
 
 ## Contents
 

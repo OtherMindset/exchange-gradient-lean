@@ -594,6 +594,10 @@ import LongTable.P_mybqlnck_7vce79
 #print axioms R17.Z17D.Reader.first_order_is_eq4_instance
 #check @R17.Z17D.Reader.ground_exists
 #print axioms R17.Z17D.Reader.ground_exists
+#check @R16.Y16B.Coef.left_value
+#print axioms R16.Y16B.Coef.left_value
+#check @R16.Y16B.Fock.split
+#print axioms R16.Y16B.Fock.split
 #check @R5.E5L.Eq6.TA_first_y
 #print axioms R5.E5L.Eq6.TA_first_y
 #check @R5.E5L.Red.limit_points_of_inner_first
@@ -642,7 +646,3 @@ import LongTable.P_mybqlnck_7vce79
 #print axioms E2Res.R8
 #check @ExgReq.J0_tendsto
 #print axioms ExgReq.J0_tendsto
-#check @R16.Y16B.Coef.left_value
-#print axioms R16.Y16B.Coef.left_value
-#check @R16.Y16B.Fock.split
-#print axioms R16.Y16B.Fock.split

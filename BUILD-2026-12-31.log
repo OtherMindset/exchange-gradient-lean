@@ -1,4 +1,4 @@
-⚠ [2831/2956] Replayed LongTable.P_my98pdxl_qlkfgo
+⚠ [2834/2996] Replayed LongTable.P_my98pdxl_qlkfgo
 warning: LongTable/P_my98pdxl_qlkfgo.lean: imports `Mathlib.Analysis.Complex.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_my98pdxl_qlkfgo.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_my98pdxl_qlkfgo.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
@@ -6,16 +6,16 @@ warning: LongTable/P_my98pdxl_qlkfgo.lean: imports `Mathlib.MeasureTheory.Integr
 info: LongTable/P_my98pdxl_qlkfgo.lean:361:0: 'R3.E3L.SmallK.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my98pdxl_qlkfgo.lean:362:0: 'R3.E3L.SmallK.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my98pdxl_qlkfgo.lean:363:0: 'R3.E3L.SmallK.X_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [2834/2956] Replayed LongTable.P_my9kugkb_f4911i
+⚠ [2835/2996] Replayed LongTable.P_my9kugkb_f4911i
 warning: LongTable/P_my9kugkb_f4911i.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_my9kugkb_f4911i.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 info: LongTable/P_my9kugkb_f4911i.lean:409:0: 'R5.E5L.Sum.G_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9kugkb_f4911i.lean:410:0: 'R5.E5L.Sum.TA_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2835/2956] Replayed LongTable.P_my9kwrr2_gbc57d
+ℹ [2836/2996] Replayed LongTable.P_my9kwrr2_gbc57d
 info: LongTable/P_my9kwrr2_gbc57d.lean:306:0: 'R5.E5L.Sum.TB_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9kwrr2_gbc57d.lean:307:0: 'R5.E5L.Sum.sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9kwrr2_gbc57d.lean:308:0: 'R5.E5L.Sum.sum_rule_half' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [2836/2956] Replayed LongTable.P_my9bd8z4_huf7wz
+⚠ [2837/2996] Replayed LongTable.P_my9bd8z4_huf7wz
 warning: LongTable/P_my9bd8z4_huf7wz.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_my9bd8z4_huf7wz.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_my9bd8z4_huf7wz.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
@@ -23,14 +23,14 @@ info: LongTable/P_my9bd8z4_huf7wz.lean:273:0: 'R4.E4L.Density.log_bounds' depend
 info: LongTable/P_my9bd8z4_huf7wz.lean:274:0: 'R4.E4L.Density.arctan_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9bd8z4_huf7wz.lean:275:0: 'R4.E4L.Density.ell_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9bd8z4_huf7wz.lean:276:0: 'R4.E4L.Density.main_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2837/2956] Replayed LongTable.P_my9bi7y9_vuhqii
+ℹ [2838/2996] Replayed LongTable.P_my9bi7y9_vuhqii
 info: LongTable/P_my9bi7y9_vuhqii.lean:266:0: 'R4.E4L.Density.P_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9bi7y9_vuhqii.lean:267:0: 'R4.E4L.Density.T_low' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2838/2956] Replayed LongTable.P_my9bltuc_8gv3d1
+ℹ [2839/2996] Replayed LongTable.P_my9bltuc_8gv3d1
 info: LongTable/P_my9bltuc_8gv3d1.lean:309:0: 'R4.E4L.Final.h_q' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9bltuc_8gv3d1.lean:310:0: 'R4.E4L.Final.ell_fine' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9bltuc_8gv3d1.lean:311:0: 'R4.E4L.Final.eq3_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [2839/2956] Replayed LongTable.P_my98dc5i_pe575x
+⚠ [2840/2996] Replayed LongTable.P_my98dc5i_pe575x
 warning: LongTable/P_my98dc5i_pe575x.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_my98dc5i_pe575x.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_my98dc5i_pe575x.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
@@ -43,41 +43,41 @@ info: LongTable/P_my98dc5i_pe575x.lean:392:0: 'R3.E3L.Ray.limit_points' depends 
 info: LongTable/P_my98dc5i_pe575x.lean:393:0: 'R3.E3L.Ray.no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my98dc5i_pe575x.lean:394:0: 'R3.E3L.Ray.FW_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my98dc5i_pe575x.lean:395:0: 'R3.E3L.Ray.every_value' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2840/2956] Replayed LongTable.P_my9ajakh_a34bgn
+ℹ [2841/2996] Replayed LongTable.P_my9ajakh_a34bgn
 info: LongTable/P_my9ajakh_a34bgn.lean:433:0: 'R4.E4L.Bound.error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9ajakh_a34bgn.lean:434:0: 'R4.E4L.Bound.close' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9ajakh_a34bgn.lean:435:0: 'R4.E4L.Bound.limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9ajakh_a34bgn.lean:436:0: 'R4.E4L.Bound.nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2841/2956] Replayed LongTable.P_my9btdxv_ngrt8t
+ℹ [2842/2996] Replayed LongTable.P_my9btdxv_ngrt8t
 info: LongTable/P_my9btdxv_ngrt8t.lean:169:0: 'R4.E4L.Setup.ind_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9btdxv_ngrt8t.lean:170:0: 'R4.E4L.Setup.Tin_high' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9btdxv_ngrt8t.lean:171:0: 'R4.E4L.Setup.f_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2842/2956] Replayed LongTable.P_my9bwuyo_yzwhcv
+ℹ [2843/2996] Replayed LongTable.P_my9bwuyo_yzwhcv
 info: LongTable/P_my9bwuyo_yzwhcv.lean:444:0: 'R4.E4L.Response.error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9bwuyo_yzwhcv.lean:445:0: 'R4.E4L.Response.limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2843/2956] Replayed LongTable.P_my9l07au_ry4z4i
+ℹ [2844/2996] Replayed LongTable.P_my9l07au_ry4z4i
 info: LongTable/P_my9l07au_ry4z4i.lean:231:0: 'R5.E5L.Red.TA_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9l07au_ry4z4i.lean:232:0: 'R5.E5L.Red.T_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9l07au_ry4z4i.lean:233:0: 'R5.E5L.Red.phys_of_inner_first' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9l07au_ry4z4i.lean:234:0: 'R5.E5L.Red.limit_points_of_inner_first' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2844/2956] Replayed LongTable.P_my9lakyy_43a5o4
+ℹ [2845/2996] Replayed LongTable.P_my9lakyy_43a5o4
 info: LongTable/P_my9lakyy_43a5o4.lean:334:0: 'R5.E5L.Eq6.G_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9lakyy_43a5o4.lean:335:0: 'R5.E5L.Eq6.F_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9lakyy_43a5o4.lean:336:0: 'R5.E5L.Eq6.ulog' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [2848/2956] Replayed LongTable.P_my9kgpw3_svz8sn
+⚠ [2848/2996] Replayed LongTable.P_my9kgpw3_svz8sn
 warning: LongTable/P_my9kgpw3_svz8sn.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_my9kgpw3_svz8sn.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 info: LongTable/P_my9kgpw3_svz8sn.lean:329:0: 'R5.E5.Halves.eq3_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9kgpw3_svz8sn.lean:330:0: 'R5.E5.Halves.eq3_halves_half' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9kgpw3_svz8sn.lean:331:0: 'R5.E5.Halves.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2849/2956] Replayed LongTable.P_my9lclgw_zgzr2j
+ℹ [2849/2996] Replayed LongTable.P_my9lclgw_zgzr2j
 info: LongTable/P_my9lclgw_zgzr2j.lean:444:0: 'R5.E5L.Eq6.TA_first' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9lclgw_zgzr2j.lean:445:0: 'R5.E5L.Eq6.TA_first_y' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9lclgw_zgzr2j.lean:446:0: 'R5.E5L.Eq6.TA_first_half' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2850/2956] Replayed LongTable.P_mya34sox_pa5rs1
+ℹ [2850/2996] Replayed LongTable.P_mya34sox_pa5rs1
 info: LongTable/P_mya34sox_pa5rs1.lean:336:0: 'R6.E6LA.First.kap_int' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mya34sox_pa5rs1.lean:337:0: 'R6.E6LA.First.TB_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [2859/2956] Replayed LongTable.P_mya3s1jb_xl6jw4
+⚠ [2859/2996] Replayed LongTable.P_mya3s1jb_xl6jw4
 warning: LongTable/P_mya3s1jb_xl6jw4.lean: imports `Mathlib.MeasureTheory.Measure.Haar.NormedSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_mya3s1jb_xl6jw4.lean: imports `Mathlib.MeasureTheory.Group.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_mya3s1jb_xl6jw4.lean:261:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
@@ -95,7 +95,7 @@ Hint: Replace the deprecated name:
 info: LongTable/P_mya3s1jb_xl6jw4.lean:301:0: 'R6.E6LA.Second.eQ_sinh' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mya3s1jb_xl6jw4.lean:302:0: 'R6.E6LA.Second.H_int' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mya3s1jb_xl6jw4.lean:303:0: 'R6.E6LA.Second.square' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [2860/2956] Replayed LongTable.P_mya3wmr9_4r71cr
+⚠ [2860/2996] Replayed LongTable.P_mya3wmr9_4r71cr
 warning: LongTable/P_mya3wmr9_4r71cr.lean:140:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
 
 Hint: Replace the deprecated name:
@@ -112,16 +112,16 @@ info: LongTable/P_mya3wmr9_4r71cr.lean:377:0: 'R6.E6LA.Third.eQ_int' depends on 
 info: LongTable/P_mya3wmr9_4r71cr.lean:378:0: 'R6.E6LA.Third.TB_first' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mya3wmr9_4r71cr.lean:379:0: 'R6.E6LA.Third.first' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mya3wmr9_4r71cr.lean:380:0: 'R6.E6LA.Third.limit_points_of_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2861/2956] Replayed LongTable.P_my9l365k_ssjvc2
+ℹ [2861/2996] Replayed LongTable.P_my9l365k_ssjvc2
 info: LongTable/P_my9l365k_ssjvc2.lean:213:0: 'R5.E5L.Mid.TB_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9l365k_ssjvc2.lean:214:0: 'R5.E5L.Mid.TA_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_my9l365k_ssjvc2.lean:215:0: 'R5.E5L.Mid.T_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2862/2956] Replayed LongTable.P_mya4c3dh_e2iv26
+ℹ [2862/2996] Replayed LongTable.P_mya4c3dh_e2iv26
 info: LongTable/P_mya4c3dh_e2iv26.lean:514:0: 'R6.E6.Red2.TB_low' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2863/2956] Replayed LongTable.P_mya3yj4x_5m0mv8
+ℹ [2863/2996] Replayed LongTable.P_mya3yj4x_5m0mv8
 info: LongTable/P_mya3yj4x_5m0mv8.lean:314:0: 'R6.E6.Der.weight_int' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mya3yj4x_5m0mv8.lean:315:0: 'R6.E6.Der.N_der' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [2864/2956] Replayed LongTable.P_mya3gxd0_ldbqkd
+⚠ [2864/2996] Replayed LongTable.P_mya3gxd0_ldbqkd
 warning: LongTable/P_mya3gxd0_ldbqkd.lean:174:60: This simp argument is unused:
   Pi.sub_apply
 
@@ -161,15 +161,15 @@ info: LongTable/P_mya3gxd0_ldbqkd.lean:416:0: 'R6.E6LB.Starter.TA_explicit' depe
 info: LongTable/P_mya3gxd0_ldbqkd.lean:417:0: 'R6.E6LB.Starter.TA_N' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mya3gxd0_ldbqkd.lean:418:0: 'R6.E6LB.Starter.partial_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mya3gxd0_ldbqkd.lean:419:0: 'R6.E6LB.Starter.h_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2865/2956] Replayed LongTable.P_mya4egbt_lpwumx
+ℹ [2865/2996] Replayed LongTable.P_mya4egbt_lpwumx
 info: LongTable/P_mya4egbt_lpwumx.lean:210:0: 'R6.E6.Inner.T_low' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mya4egbt_lpwumx.lean:211:0: 'R6.E6.Inner.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mya4egbt_lpwumx.lean:212:0: 'R6.E6.Inner.limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2866/2956] Replayed LongTable.P_mybkhvmm_52lr9t
+ℹ [2866/2996] Replayed LongTable.P_mybkhvmm_52lr9t
 info: LongTable/P_mybkhvmm_52lr9t.lean:420:0: 'R14.E14C.Est.total' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybkhvmm_52lr9t.lean:421:0: 'R14.E14C.Est.crude' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybkhvmm_52lr9t.lean:422:0: 'R14.E14C.Est.fine' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [2915/2956] Replayed LongTable.P_myb3j63n_wxbbq1
+⚠ [2915/2996] Replayed LongTable.P_myb3j63n_wxbbq1
 warning: LongTable/P_myb3j63n_wxbbq1.lean: imports `Mathlib.Analysis.Complex.Poisson` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_myb3j63n_wxbbq1.lean: imports `Mathlib.Analysis.SpecialFunctions.PolarCoord` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_myb3j63n_wxbbq1.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
@@ -179,42 +179,42 @@ warning: LongTable/P_myb3j63n_wxbbq1.lean: imports `Mathlib.MeasureTheory.Measur
 warning: LongTable/P_myb3j63n_wxbbq1.lean: imports `Mathlib.MeasureTheory.Function.JacobianOneDim` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 info: LongTable/P_myb3j63n_wxbbq1.lean:441:0: 'R11.E11.Geo.phi_int' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_myb3j63n_wxbbq1.lean:442:0: 'R11.E11.Geo.sph' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2916/2956] Replayed LongTable.P_myb3nq2p_dclhz6
+ℹ [2916/2996] Replayed LongTable.P_myb3nq2p_dclhz6
 info: LongTable/P_myb3nq2p_dclhz6.lean:414:0: 'R11.E11.Geo.lune' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_myb3nq2p_dclhz6.lean:415:0: 'R11.E11.Geo.ball_pot' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2917/2956] Replayed LongTable.P_myb3rv25_mpctjv
+ℹ [2917/2996] Replayed LongTable.P_myb3rv25_mpctjv
 info: LongTable/P_myb3rv25_mpctjv.lean:430:0: 'R11.E11.Geo.cross_real' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_myb3rv25_mpctjv.lean:431:0: 'R11.E11.Geo.E2_val' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2918/2956] Replayed LongTable.P_myb3w44x_u879ap
+ℹ [2918/2996] Replayed LongTable.P_myb3w44x_u879ap
 info: LongTable/P_myb3w44x_u879ap.lean:454:0: 'R11.E11.Geo.first_split' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2919/2956] Replayed LongTable.P_myb3ztse_am090r
+ℹ [2919/2996] Replayed LongTable.P_myb3ztse_am090r
 info: LongTable/P_myb3ztse_am090r.lean:439:0: 'R11.E11.Geo.first' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2920/2956] Replayed LongTable.P_mya4gdgp_8q009t
+ℹ [2920/2996] Replayed LongTable.P_mya4gdgp_8q009t
 info: LongTable/P_mya4gdgp_8q009t.lean:139:0: 'R6.E6LB.Final.limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mya4gdgp_8q009t.lean:140:0: 'R6.E6LB.Final.no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mya4gdgp_8q009t.lean:141:0: 'R6.E6LB.Final.I_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2921/2956] Replayed LongTable.P_myb43i2l_d2o0wy
+ℹ [2921/2996] Replayed LongTable.P_myb43i2l_d2o0wy
 info: LongTable/P_myb43i2l_d2o0wy.lean:460:0: 'R11.E11.Final.response_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_myb43i2l_d2o0wy.lean:461:0: 'R11.E11.Final.response_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_myb43i2l_d2o0wy.lean:462:0: 'R11.E11.Final.Ig_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_myb43i2l_d2o0wy.lean:463:0: 'R11.E11.Final.local_term' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_myb43i2l_d2o0wy.lean:464:0: 'R11.E11.Final.limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_myb43i2l_d2o0wy.lean:465:0: 'R11.E11.Final.no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2922/2956] Replayed LongTable.P_mybkmwm0_txx7vy
+ℹ [2922/2996] Replayed LongTable.P_mybkmwm0_txx7vy
 info: LongTable/P_mybkmwm0_txx7vy.lean:436:0: 'R14.E14C.Reg.local_term' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybkmwm0_txx7vy.lean:437:0: 'R14.E14C.Reg.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybkmwm0_txx7vy.lean:438:0: 'R14.E14C.Reg.ray_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybkmwm0_txx7vy.lean:439:0: 'R14.E14C.Reg.limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybkmwm0_txx7vy.lean:440:0: 'R14.E14C.Reg.yukawa_resp' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybkmwm0_txx7vy.lean:441:0: 'R14.E14C.Reg.yukawa_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2923/2956] Replayed LongTable.P_mybkqbxl_pnq9uj
+ℹ [2923/2996] Replayed LongTable.P_mybkqbxl_pnq9uj
 info: LongTable/P_mybkqbxl_pnq9uj.lean:319:0: 'R14.E14C.Ends.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybkqbxl_pnq9uj.lean:320:0: 'R14.E14C.Ends.enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybkqbxl_pnq9uj.lean:321:0: 'R14.E14C.Ends.limit_points_between' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybkqbxl_pnq9uj.lean:322:0: 'R14.E14C.Ends.same_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybkqbxl_pnq9uj.lean:323:0: 'R14.E14C.Ends.regulator_of_eventually_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybkqbxl_pnq9uj.lean:324:0: 'R14.E14C.Ends.regulator_of_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2924/2956] Replayed LongTable.P_myboieca_9skpfl
+ℹ [2924/2996] Replayed LongTable.P_myboieca_9skpfl
 info: LongTable/P_myboieca_9skpfl.lean:301:0: @far_end : ∀ {g : ℝ → ℝ}, Regulator g → Tendsto (Phi g) atTop (𝓝 (1 / 36)) ∧ LimitPoint g (1 / 36)
 info: LongTable/P_myboieca_9skpfl.lean:302:0: @near_end : ∀ {g : ℝ → ℝ},
   Regulator g → ∀ {g0 : ℝ}, Tendsto g (𝓝[>] 0) (𝓝 g0) → Tendsto (Phi g) (𝓝[>] 0) (𝓝 (1 / 36 + (1 - g0) / 24))
@@ -237,7 +237,7 @@ info: LongTable/P_myboieca_9skpfl.lean:307:0: 'R16.Y16C.Ends.near_end' depends o
 info: LongTable/P_myboieca_9skpfl.lean:308:0: 'R16.Y16C.Ends.regulator_first' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_myboieca_9skpfl.lean:309:0: 'R16.Y16C.Ends.far_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_myboieca_9skpfl.lean:310:0: 'R16.Y16C.Ends.near_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [2955/3084] Replayed LongTable.P_mybpj704_5o0jvv
+⚠ [2955/2996] Replayed LongTable.P_mybpj704_5o0jvv
 warning: LongTable/P_mybpj704_5o0jvv.lean: imports `Mathlib.Analysis.Fourier.RiemannLebesgueLemma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_mybpj704_5o0jvv.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_mybpj704_5o0jvv.lean: imports `Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
@@ -272,7 +272,7 @@ info: LongTable/P_mybpj704_5o0jvv.lean:476:0: 'R17.Z17B.Cutoff.cutoff_ends' depe
 info: LongTable/P_mybpj704_5o0jvv.lean:477:0: 'R17.Z17B.Cutoff.cutoff_limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybpj704_5o0jvv.lean:478:0: 'R17.Z17B.Cutoff.quartic_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybpj704_5o0jvv.lean:479:0: 'R17.Z17B.Cutoff.quartic_above_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [2958/3084] Replayed LongTable.P_mybplmig_5vf3ec
+⚠ [2958/2996] Replayed LongTable.P_mybplmig_5vf3ec
 warning: LongTable/P_mybplmig_5vf3ec.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_mybplmig_5vf3ec.lean: imports `Mathlib.MeasureTheory.Integral.Gamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: LongTable/P_mybplmig_5vf3ec.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Series` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
@@ -871,29 +871,7 @@ info: LongTable/P_mybq5bjk_ki7qoh.lean:352:0: 'R17.Z17A.Reader.known_interaction
 info: LongTable/P_mybq5bjk_ki7qoh.lean:353:0: 'R17.Z17A.Reader.box_coefficients_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybq5bjk_ki7qoh.lean:354:0: 'R17.Z17A.Reader.response_general_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybq5bjk_ki7qoh.lean:355:0: 'R17.Z17A.Reader.gradient_coefficient_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [9128/9141] Replayed LongTable.P_mybla4yy_n0oudn
-info: LongTable/P_mybla4yy_n0oudn.lean:250:0: 'R14.E14A.Waves.pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LongTable/P_mybla4yy_n0oudn.lean:251:0: 'R14.E14A.Waves.so_on' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [9129/9141] Replayed LongTable.P_myblexrx_fxi0w5
-info: LongTable/P_myblexrx_fxi0w5.lean:257:0: 'R14.E14A.Waves.core' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [9130/9141] Replayed LongTable.P_myblk14d_43zymj
-info: LongTable/P_myblk14d_43zymj.lean:399:0: 'R14.E14A.Reader.interaction_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LongTable/P_myblk14d_43zymj.lean:400:0: 'R14.E14A.Reader.sums_converge' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LongTable/P_myblk14d_43zymj.lean:401:0: 'R14.E14A.Reader.antisymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LongTable/P_myblk14d_43zymj.lean:402:0: 'R14.E14A.Reader.interaction_antisymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LongTable/P_myblk14d_43zymj.lean:403:0: 'R14.E14A.Reader.normalised' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LongTable/P_myblk14d_43zymj.lean:404:0: 'R14.E14A.Reader.density_is_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LongTable/P_myblk14d_43zymj.lean:405:0: 'R14.E14A.Reader.response_is_eq4' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [9131/9141] Replayed LongTable.P_mybo9r6v_cigaqy
-info: LongTable/P_mybo9r6v_cigaqy.lean:350:0: 'R15.X15C.Free.free_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LongTable/P_mybo9r6v_cigaqy.lean:351:0: 'R15.X15C.Free.form' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LongTable/P_mybo9r6v_cigaqy.lean:352:0: 'R15.X15C.Free.trace_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [9132/9141] Replayed LongTable.P_mybocmp8_vh7j8x
-info: LongTable/P_mybocmp8_vh7j8x.lean:409:0: 'R15.X15C.Free.ground' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LongTable/P_mybocmp8_vh7j8x.lean:410:0: 'R15.X15C.Free.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LongTable/P_mybocmp8_vh7j8x.lean:411:0: 'R15.X15C.Free.deriv_of' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LongTable/P_mybocmp8_vh7j8x.lean:412:0: 'R15.X15C.Free.expands_lowest' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [9133/9141] Built LongTable.P_mybqac1q_p3pa5r (7.1s)
+⚠ [9128/9141] Replayed LongTable.P_mybqac1q_p3pa5r
 warning: LongTable/P_mybqac1q_p3pa5r.lean:118:48: `dif_pos` has been deprecated: Use `dite_eq_left` instead
 
 Hint: Replace the deprecated name:
@@ -947,32 +925,54 @@ info: LongTable/P_mybqac1q_p3pa5r.lean:169:0: 'R17.Z17E.Box.cutoff_box_rays' dep
 info: LongTable/P_mybqac1q_p3pa5r.lean:170:0: 'R17.Z17E.Box.cutoff_box_limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybqac1q_p3pa5r.lean:171:0: 'R17.Z17E.Box.quartic_box_series' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybqac1q_p3pa5r.lean:172:0: 'R17.Z17E.Box.cutoff_box_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9129/9141] Replayed LongTable.P_mybla4yy_n0oudn
+info: LongTable/P_mybla4yy_n0oudn.lean:250:0: 'R14.E14A.Waves.pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mybla4yy_n0oudn.lean:251:0: 'R14.E14A.Waves.so_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9130/9141] Replayed LongTable.P_myblexrx_fxi0w5
+info: LongTable/P_myblexrx_fxi0w5.lean:257:0: 'R14.E14A.Waves.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9131/9141] Replayed LongTable.P_myblk14d_43zymj
+info: LongTable/P_myblk14d_43zymj.lean:399:0: 'R14.E14A.Reader.interaction_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myblk14d_43zymj.lean:400:0: 'R14.E14A.Reader.sums_converge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myblk14d_43zymj.lean:401:0: 'R14.E14A.Reader.antisymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myblk14d_43zymj.lean:402:0: 'R14.E14A.Reader.interaction_antisymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myblk14d_43zymj.lean:403:0: 'R14.E14A.Reader.normalised' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myblk14d_43zymj.lean:404:0: 'R14.E14A.Reader.density_is_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myblk14d_43zymj.lean:405:0: 'R14.E14A.Reader.response_is_eq4' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9132/9141] Replayed LongTable.P_mybo9r6v_cigaqy
+info: LongTable/P_mybo9r6v_cigaqy.lean:350:0: 'R15.X15C.Free.free_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mybo9r6v_cigaqy.lean:351:0: 'R15.X15C.Free.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mybo9r6v_cigaqy.lean:352:0: 'R15.X15C.Free.trace_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9133/9141] Replayed LongTable.P_mybocmp8_vh7j8x
+info: LongTable/P_mybocmp8_vh7j8x.lean:409:0: 'R15.X15C.Free.ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mybocmp8_vh7j8x.lean:410:0: 'R15.X15C.Free.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mybocmp8_vh7j8x.lean:411:0: 'R15.X15C.Free.deriv_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mybocmp8_vh7j8x.lean:412:0: 'R15.X15C.Free.expands_lowest' depends on axioms: [propext, Classical.choice, Quot.sound]
 ℹ [9134/9141] Replayed LongTable.P_myboh404_ui2ndi
 info: LongTable/P_myboh404_ui2ndi.lean:325:0: 'R15.X15C.Reader.noninteracting_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_myboh404_ui2ndi.lean:326:0: 'R15.X15C.Reader.ground_energy_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_myboh404_ui2ndi.lean:327:0: 'R15.X15C.Reader.interaction_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_myboh404_ui2ndi.lean:328:0: 'R15.X15C.Reader.first_order_is_eq4' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_myboh404_ui2ndi.lean:329:0: 'R15.X15C.Reader.two_electrons_response' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [9135/9141] Built LongTable.P_mybq7wrn_eqzbm1 (20s)
+ℹ [9135/9141] Replayed LongTable.P_mybq7wrn_eqzbm1
 info: LongTable/P_mybq7wrn_eqzbm1.lean:449:0: 'R17.Z17D.Gap.splitB' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybq7wrn_eqzbm1.lean:450:0: 'R17.Z17D.Form.sq_H' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [9136/9141] Built LongTable.P_mybqbi9u_k3mff6 (20s)
+ℹ [9136/9141] Replayed LongTable.P_mybqbi9u_k3mff6
 info: LongTable/P_mybqbi9u_k3mff6.lean:443:0: 'R17.Z17D.Form.sq_W' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybqbi9u_k3mff6.lean:444:0: 'R17.Z17D.Form.cut_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybqbi9u_k3mff6.lean:445:0: 'R17.Z17D.Pair.core' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [9137/9141] Built LongTable.P_mybqf15j_l6pwk4 (11s)
+ℹ [9137/9141] Replayed LongTable.P_mybqf15j_l6pwk4
 info: LongTable/P_mybqf15j_l6pwk4.lean:438:0: 'R17.Z17D.Key.psi_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybqf15j_l6pwk4.lean:439:0: 'R17.Z17D.Key.key' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybqf15j_l6pwk4.lean:440:0: 'R17.Z17D.Key.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybqf15j_l6pwk4.lean:441:0: 'R17.Z17D.Key.first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [9138/9141] Built LongTable.P_mybqlnck_7vce79 (8.1s)
+ℹ [9138/9141] Replayed LongTable.P_mybqlnck_7vce79
 info: LongTable/P_mybqlnck_7vce79.lean:357:0: 'R17.Z17D.Reader.energy_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybqlnck_7vce79.lean:358:0: 'R17.Z17D.Reader.noninteracting_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybqlnck_7vce79.lean:359:0: 'R17.Z17D.Reader.interaction_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybqlnck_7vce79.lean:360:0: 'R17.Z17D.Reader.first_order_is_eq4' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybqlnck_7vce79.lean:361:0: 'R17.Z17D.Reader.first_order_is_eq4_bare' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LongTable/P_mybqlnck_7vce79.lean:362:0: 'R17.Z17D.Reader.two_electrons' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [9140/9141] Built ExchangeGradient (5.8s)
+ℹ [9140/9141] Built ExchangeGradient (30s)
 info: ExchangeGradient.lean:37:0: @R11.E11.Final.response_sector : ∀ {k m κ : ℝ},
   0 < k →
     k ≤ 1 / 2 →
@@ -2614,81 +2614,102 @@ info: ExchangeGradient.lean:593:0: R17.Z17D.Reader.first_order_is_eq4_instance :
 info: ExchangeGradient.lean:594:0: 'R17.Z17D.Reader.first_order_is_eq4_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ExchangeGradient.lean:595:0: R17.Z17D.Reader.ground_exists : ∀ (L : ℝ) (M : ℕ) (ε : ℝ), 0 < L → ∃ φ, R17.Z17D.Reader.Ground L M ε φ
 info: ExchangeGradient.lean:596:0: 'R17.Z17D.Reader.ground_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:597:0: @R5.E5L.Eq6.TA_first_y : ∀ {k : ℝ},
+info: ExchangeGradient.lean:597:0: @R16.Y16B.Coef.left_value : ∀ {β : ℝ → ℝ} {kF lc c : ℝ},
+  c ≠ 0 →
+    0 < kF →
+      0 < β kF →
+        DifferentiableAt ℝ β kF →
+          0 < lc →
+            R16.Y16B.Coef.bLeft c β kF lc =
+              R16.Y16B.Coef.bKept c β kF lc -
+                R16.Y16B.Coef.slope β kF * R16.Y16B.Coef.d (lc * β kF / kF) / (Real.pi ^ 3 * kF ^ 2)
+info: ExchangeGradient.lean:598:0: 'R16.Y16B.Coef.left_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:599:0: @R16.Y16B.Fock.split : ∀ {p : ℝ} {β : ℝ → ℝ} {kF lc : ℝ},
+  0 < kF →
+    0 < β kF →
+      DifferentiableAt ℝ β kF →
+        0 < lc →
+          0 < p →
+            HasDerivAt (fun μ => R16.Y16B.Fock.SigF (√(2 * μ)) (lc * β √(2 * μ)) p)
+              (-(R16.Y16B.Fock.Lam2 kF (lc * β kF) p +
+                  lc ^ 2 * β kF / (2 * Real.pi) * (deriv β kF / kF) * R16.Y16B.Fock.Del2 kF (lc * β kF) p))
+              (kF ^ 2 / 2)
+info: ExchangeGradient.lean:600:0: 'R16.Y16B.Fock.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:601:0: @R5.E5L.Eq6.TA_first_y : ∀ {k : ℝ},
   0 < k → k ≤ 1 / 2 → ∫ (y : ℝ) in 0..(2 + k) ^ 2, R5.E5L.Sum.TA k √y / y = R5.E5.Halves.A0 k
-info: ExchangeGradient.lean:598:0: 'R5.E5L.Eq6.TA_first_y' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:599:0: R5.E5L.Red.limit_points_of_inner_first : (∀ k ∈ Set.Ioo 0 (1 / 2),
+info: ExchangeGradient.lean:602:0: 'R5.E5L.Eq6.TA_first_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:603:0: R5.E5L.Red.limit_points_of_inner_first : (∀ k ∈ Set.Ioo 0 (1 / 2),
     ∀ y ∈ Set.Icc 0 ((2 - k) ^ 2), R5.E5L.Sum.T k y = R4.E4L.Setup.Tin k y) →
   (∀ k ∈ Set.Ioo 0 (1 / 2), ∫ (y : ℝ) in 0..(2 + k) ^ 2, R5.E5L.Sum.T k y / y = R3.E3L.SmallK.I k) →
     {x | MapClusterPt x R3.E3L.Ray.nq fun p => R4.E4L.Setup.K R5.E5L.Sum.T p.1 p.2} = Set.Icc (1 / 36) (5 / 72)
-info: ExchangeGradient.lean:600:0: 'R5.E5L.Red.limit_points_of_inner_first' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:601:0: @R5.E5L.Sum.sum_rule : ∀ {k : ℝ},
+info: ExchangeGradient.lean:604:0: 'R5.E5L.Red.limit_points_of_inner_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:605:0: @R5.E5L.Sum.sum_rule : ∀ {k : ℝ},
   0 < k → k ≤ 1 / 2 → ∫ (y : ℝ) in 0..(2 + k) ^ 2, R5.E5L.Sum.T k y = -(2 * R3.E3L.SmallK.f (k / 2) ^ 2)
-info: ExchangeGradient.lean:602:0: 'R5.E5L.Sum.sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:603:0: @R5.E5.Halves.eq3_halves : ∀ {k : ℝ}, 0 < k → k < 1 → R3.E3L.SmallK.I k = R5.E5.Halves.A0 k + R5.E5.Halves.B0 k
-info: ExchangeGradient.lean:604:0: 'R5.E5.Halves.eq3_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:605:0: @R6.E6.Inner.inner : ∀ {k : ℝ},
+info: ExchangeGradient.lean:606:0: 'R5.E5L.Sum.sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:607:0: @R5.E5.Halves.eq3_halves : ∀ {k : ℝ}, 0 < k → k < 1 → R3.E3L.SmallK.I k = R5.E5.Halves.A0 k + R5.E5.Halves.B0 k
+info: ExchangeGradient.lean:608:0: 'R5.E5.Halves.eq3_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:609:0: @R6.E6.Inner.inner : ∀ {k : ℝ},
   0 < k → k ≤ 1 / 2 → ∀ y ∈ Set.Icc 0 ((2 - k) ^ 2), R5.E5L.Sum.T k y = R4.E4L.Setup.Tin k y
-info: ExchangeGradient.lean:606:0: 'R6.E6.Inner.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:607:0: @R6.E6LA.Third.first : ∀ {k : ℝ},
+info: ExchangeGradient.lean:610:0: 'R6.E6.Inner.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:611:0: @R6.E6LA.Third.first : ∀ {k : ℝ},
   0 < k → k ≤ 1 / 2 → ∫ (y : ℝ) in 0..(2 + k) ^ 2, R5.E5L.Sum.T k y / y = R3.E3L.SmallK.I k
-info: ExchangeGradient.lean:608:0: 'R6.E6LA.Third.first' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:609:0: R3.E3L.SmallK.limit : Filter.Tendsto R3.E3L.SmallK.I (nhdsWithin 0 (Set.Ioi 0)) (nhds (-1))
-info: ExchangeGradient.lean:610:0: 'R3.E3L.SmallK.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:611:0: R3.E3L.SmallK.coeff : Filter.Tendsto (fun k => (R3.E3L.SmallK.I k + 1) / k ^ 2) (nhdsWithin 0 (Set.Ioi 0))
+info: ExchangeGradient.lean:612:0: 'R6.E6LA.Third.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:613:0: R3.E3L.SmallK.limit : Filter.Tendsto R3.E3L.SmallK.I (nhdsWithin 0 (Set.Ioi 0)) (nhds (-1))
+info: ExchangeGradient.lean:614:0: 'R3.E3L.SmallK.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:615:0: R3.E3L.SmallK.coeff : Filter.Tendsto (fun k => (R3.E3L.SmallK.I k + 1) / k ^ 2) (nhdsWithin 0 (Set.Ioi 0))
   (nhds (1 / 36))
-info: ExchangeGradient.lean:612:0: 'R3.E3L.SmallK.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:613:0: R3.E3L.SmallK.X_coeff : Filter.Tendsto (fun k => (R3.E3L.SmallK.X k - 1) / (k / 2) ^ 2) (nhdsWithin 0 (Set.Ioi 0))
+info: ExchangeGradient.lean:616:0: 'R3.E3L.SmallK.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:617:0: R3.E3L.SmallK.X_coeff : Filter.Tendsto (fun k => (R3.E3L.SmallK.X k - 1) / (k / 2) ^ 2) (nhdsWithin 0 (Set.Ioi 0))
   (nhds (5 / 9))
-info: ExchangeGradient.lean:614:0: 'R3.E3L.SmallK.X_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:615:0: R3.E3L.SmallK.sham_ratio : 10 / 7 * (7 / 18) = 5 / 9
-info: ExchangeGradient.lean:616:0: 'R3.E3L.SmallK.sham_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:617:0: @R3.E3L.Ray.limit_points : ∀ {K : ℝ → ℝ → ℝ} {C : ℝ},
+info: ExchangeGradient.lean:618:0: 'R3.E3L.SmallK.X_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:619:0: R3.E3L.SmallK.sham_ratio : 10 / 7 * (7 / 18) = 5 / 9
+info: ExchangeGradient.lean:620:0: 'R3.E3L.SmallK.sham_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:621:0: @R3.E3L.Ray.limit_points : ∀ {K : ℝ → ℝ → ℝ} {C : ℝ},
   R3.E3L.Ray.Close K C → {x | MapClusterPt x R3.E3L.Ray.nq fun p => K p.1 p.2} = Set.Icc (1 / 36) (5 / 72)
-info: ExchangeGradient.lean:618:0: 'R3.E3L.Ray.limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:619:0: @R3.E3L.Ray.no_limit : ∀ {K : ℝ → ℝ → ℝ} {C : ℝ},
+info: ExchangeGradient.lean:622:0: 'R3.E3L.Ray.limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:623:0: @R3.E3L.Ray.no_limit : ∀ {K : ℝ → ℝ → ℝ} {C : ℝ},
   R3.E3L.Ray.Close K C → ¬∃ L, Filter.Tendsto (fun p => K p.1 p.2) R3.E3L.Ray.nq (nhds L)
-info: ExchangeGradient.lean:620:0: 'R3.E3L.Ray.no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:621:0: R6.E6LB.Final.limit_points : ∀ (x : ℝ), R6.E6LB.Final.LimitPoint x ↔ 1 / 36 ≤ x ∧ x ≤ 5 / 72
-info: ExchangeGradient.lean:622:0: 'R6.E6LB.Final.limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:623:0: R6.E6LB.Final.no_limit : ¬∃ L,
+info: ExchangeGradient.lean:624:0: 'R3.E3L.Ray.no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:625:0: R6.E6LB.Final.limit_points : ∀ (x : ℝ), R6.E6LB.Final.LimitPoint x ↔ 1 / 36 ≤ x ∧ x ≤ 5 / 72
+info: ExchangeGradient.lean:626:0: 'R6.E6LB.Final.limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:627:0: R6.E6LB.Final.no_limit : ¬∃ L,
     Filter.Tendsto (fun p => R6.E6LB.Final.K p.1 p.2) (nhdsWithin (0, 0) (Set.Ioi 0 ×ˢ Set.Ioi 0)) (nhds L)
-info: ExchangeGradient.lean:624:0: 'R6.E6LB.Final.no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:625:0: @R4.E4L.Density.P_bound : ∀ {k q : ℝ},
+info: ExchangeGradient.lean:628:0: 'R6.E6LB.Final.no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:629:0: @R4.E4L.Density.P_bound : ∀ {k q : ℝ},
   0 < k →
     k ≤ 1 / 2 → 0 < q → q < k → |R4.E4L.Density.P k q + k / 24 * (1 + 9 * (q / k) ^ 2 - 4 * (q / k) ^ 3)| ≤ k ^ 3 / 12
-info: ExchangeGradient.lean:626:0: 'R4.E4L.Density.P_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:627:0: @R4.E4L.Density.T_low : ∀ {k Q : ℝ},
+info: ExchangeGradient.lean:630:0: 'R4.E4L.Density.P_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:631:0: @R4.E4L.Density.T_low : ∀ {k Q : ℝ},
   0 < k →
     k ≤ 1 / 2 →
       0 ≤ Q →
         Q ≤ k → |(∫ (q : ℝ) in 0..Q, 2 * R4.E4L.Density.P k q) + Q ^ 2 / 4 - R4.E4L.Density.lead k Q| ≤ k ^ 3 * Q / 6
-info: ExchangeGradient.lean:628:0: 'R4.E4L.Density.T_low' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:629:0: @R4.E4L.Bound.limit_points : ∀ {D : ℝ → ℝ → ℝ} {Y : ℝ → ℝ} {A k0 : ℝ},
+info: ExchangeGradient.lean:632:0: 'R4.E4L.Density.T_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:633:0: @R4.E4L.Bound.limit_points : ∀ {D : ℝ → ℝ → ℝ} {Y : ℝ → ℝ} {A k0 : ℝ},
   R4.E4L.Bound.Data D Y A k0 →
     0 < k0 →
       k0 ≤ 1 → {x | MapClusterPt x R3.E3L.Ray.nq fun p => R4.E4L.Bound.Kof D Y p.1 p.2} = Set.Icc (1 / 36) (5 / 72)
-info: ExchangeGradient.lean:630:0: 'R4.E4L.Bound.limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:631:0: R4.E4L.Bound.nonvacuous : R4.E4L.Bound.Data R4.E4L.Bound.Dex (fun x => 1) 1 1
-info: ExchangeGradient.lean:632:0: 'R4.E4L.Bound.nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:633:0: @R4.E4L.Final.eq3_rate : ∀ {k : ℝ}, 0 < k → k ≤ 1 / 2 → |R3.E3L.SmallK.I k + 1 - k ^ 2 / 36| ≤ k ^ 4 / 15
-info: ExchangeGradient.lean:634:0: 'R4.E4L.Final.eq3_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:635:0: @R4.E4L.Response.limit_points : ∀ {T : ℝ → ℝ → ℝ} {B : ℝ},
+info: ExchangeGradient.lean:634:0: 'R4.E4L.Bound.limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:635:0: R4.E4L.Bound.nonvacuous : R4.E4L.Bound.Data R4.E4L.Bound.Dex (fun x => 1) 1 1
+info: ExchangeGradient.lean:636:0: 'R4.E4L.Bound.nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:637:0: @R4.E4L.Final.eq3_rate : ∀ {k : ℝ}, 0 < k → k ≤ 1 / 2 → |R3.E3L.SmallK.I k + 1 - k ^ 2 / 36| ≤ k ^ 4 / 15
+info: ExchangeGradient.lean:638:0: 'R4.E4L.Final.eq3_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:639:0: @R4.E4L.Response.limit_points : ∀ {T : ℝ → ℝ → ℝ} {B : ℝ},
   0 ≤ B →
     (∀ k ∈ Set.Ioo 0 (1 / 2), R4.E4L.Setup.Phys (T k) k B) →
       {x | MapClusterPt x R3.E3L.Ray.nq fun p => R4.E4L.Setup.K T p.1 p.2} = Set.Icc (1 / 36) (5 / 72)
-info: ExchangeGradient.lean:636:0: 'R4.E4L.Response.limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:637:0: @E2Res.R5 : ∀ {a b s : ℝ},
+info: ExchangeGradient.lean:640:0: 'R4.E4L.Response.limit_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:641:0: @E2Res.R5 : ∀ {a b s : ℝ},
   0 < a →
     0 < b →
       a + b = 2 →
         -a < s →
           s < b → s ≠ 0 → Filter.Tendsto (fun z => E2Res.G a b z s / z) (nhdsWithin 0 {0}ᶜ) (nhds (E2Res.Res a b s))
-info: ExchangeGradient.lean:638:0: 'E2Res.R5' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:639:0: E2Res.R5_instance : Filter.Tendsto (fun z => E2Res.G (1 / 2) (3 / 2) z 1 / z) (nhdsWithin 0 {0}ᶜ)
+info: ExchangeGradient.lean:642:0: 'E2Res.R5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:643:0: E2Res.R5_instance : Filter.Tendsto (fun z => E2Res.G (1 / 2) (3 / 2) z 1 / z) (nhdsWithin 0 {0}ᶜ)
   (nhds (6 * Real.log (3 / 2) - 2))
-info: ExchangeGradient.lean:640:0: 'E2Res.R5_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:641:0: @E2Res.R8 : ∀ {a b p q : ℝ},
+info: ExchangeGradient.lean:644:0: 'E2Res.R5_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:645:0: @E2Res.R8 : ∀ {a b p q : ℝ},
   0 < a →
     0 < b →
       a + b = 2 →
@@ -2701,8 +2722,8 @@ info: ExchangeGradient.lean:641:0: @E2Res.R8 : ∀ {a b p q : ℝ},
                     (4 * (Real.log (a * b) - 1) * p * q - (p + q) ^ 2 * Real.log (e ^ 2 * (p + q) ^ 2) +
                       (p - q) ^ 2 * Real.log (e ^ 2 * (p - q) ^ 2)))
               (nhdsWithin 0 (Set.Ioi 0)) (nhds 0)
-info: ExchangeGradient.lean:642:0: 'E2Res.R8' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:643:0: @ExgReq.J0_tendsto : ∀ {a b r k : ℝ},
+info: ExchangeGradient.lean:646:0: 'E2Res.R8' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:647:0: @ExgReq.J0_tendsto : ∀ {a b r k : ℝ},
   0 < a →
     0 < b →
       a + b = 2 →
@@ -2712,30 +2733,5 @@ info: ExchangeGradient.lean:643:0: @ExgReq.J0_tendsto : ∀ {a b r k : ℝ},
               (nhds
                 (-8 * (Real.log (b / a) + Real.log r) *
                   (a * b * (1 + 2 * Real.log 2) * (Real.log (b / a) + Real.log r) + k * (3 + 2 * Real.log 2))))
-info: ExchangeGradient.lean:644:0: 'ExgReq.J0_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:645:0: @R16.Y16B.Coef.left_value : ∀ {β : ℝ → ℝ} {kF lc c : ℝ},
-  c ≠ 0 →
-    0 < kF →
-      0 < β kF →
-        DifferentiableAt ℝ β kF →
-          0 < lc →
-            R16.Y16B.Coef.bLeft c β kF lc =
-              R16.Y16B.Coef.bKept c β kF lc -
-                R16.Y16B.Coef.slope β kF * R16.Y16B.Coef.d (lc * β kF / kF) / (Real.pi ^ 3 * kF ^ 2)
-info: ExchangeGradient.lean:646:0: 'R16.Y16B.Coef.left_value' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ExchangeGradient.lean:647:0: @R16.Y16B.Fock.split : ∀ {p : ℝ} {β : ℝ → ℝ} {kF lc : ℝ},
-  0 < kF →
-    0 < β kF →
-      DifferentiableAt ℝ β kF →
-        0 < lc →
-          0 < p →
-            HasDerivAt (fun μ => R16.Y16B.Fock.SigF (√(2 * μ)) (lc * β √(2 * μ)) p)
-              (-(R16.Y16B.Fock.Lam2 kF (lc * β kF) p +
-                  lc ^ 2 * β kF / (2 * Real.pi) * (deriv β kF / kF) * R16.Y16B.Fock.Del2 kF (lc * β kF) p))
-              (kF ^ 2 / 2)
-info: ExchangeGradient.lean:648:0: 'R16.Y16B.Fock.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExchangeGradient.lean:648:0: 'ExgReq.J0_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
 Build completed successfully (9141 jobs).
-
-real	1m14.778s
-user	1m36.096s
-sys	0m10.167s

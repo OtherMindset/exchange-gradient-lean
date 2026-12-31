@@ -924,7 +924,7 @@
    ],
    "sha256": "d7fd65416bb1180e3c2bf0c0183b2502d6992e3ae17e7e666e8c84b70c003eab",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R13.E13A.LinkPi1.same_function",
     "R13.E13A.LinkPi1.full_limit",
@@ -1135,7 +1135,7 @@
    "imports": [],
    "sha256": "7a2e966049b5c777431ada78816295eeda27e98322fa2ff9804fccf60f7d3755",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R14.E14B.GroundDeriv.least_eigenvalue",
     "R14.E14B.GroundDeriv.perturbation",
@@ -1190,7 +1190,7 @@
    ],
    "sha256": "e663da0adb8eae7df1d15a34ab39276a509fbc9c859466252c7f7f0fe3e7fafb",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R14.E14C.Reg.local_term",
     "R14.E14C.Reg.uniform",
@@ -1224,7 +1224,7 @@
    ],
    "sha256": "c241d213f8836d7892eedd408db133fb4acd9adc6ef142c6a911b416628c2312",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R14.E14C.Ends.interval",
     "R14.E14C.Ends.enclosure",
@@ -1258,7 +1258,7 @@
    ],
    "sha256": "fc6229d25980e818632a0072ed924d90d4376a74a132ea99f8f2534a9712ba74",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R14.E14C.Range.which_intervals",
     "R14.E14C.Range.which_intervals_instance"
@@ -1278,7 +1278,7 @@
    ],
    "sha256": "415035c9173ce58d7d3fc345c7310de357398f293e2a35f8dc13e39c544654b2",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R14.E14D.Bare.bare_closed",
     "R14.E14D.Bare.bare_value",
@@ -1369,7 +1369,7 @@
    ],
    "sha256": "8ee56042cf6f3e51cf9773fb435b1930cbd1bcbb41578c8b15de79b653912ce0",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R15.X15C.Reader.noninteracting_ground",
     "R15.X15C.Reader.ground_energy_attained",
@@ -1422,7 +1422,7 @@
    ],
    "sha256": "018255132a666bc66955910c881449f802c05622267c6195e282b3b08ef8db9b",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R15.X15D.Inner.inner_limits",
     "R15.X15D.Inner.inner_limits_nonvacuous",
@@ -1496,7 +1496,7 @@
    ],
    "sha256": "a338d6a99a1ee6d865bab85ba57ce4c6d76fe2ddc3d470e994beb31304a8d560",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R15.X15E.Static.static_limit",
     "R15.X15E.Static.static_tendsto",
@@ -1571,7 +1571,7 @@
    ],
    "sha256": "a2cafd6145e4b7fba379d8cab4341c02c36c9a65f18f7c346455eadcd4dd6531",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R16.Y16A.Reader.box_coefficients",
     "R16.Y16A.Reader.screening_uniform",
@@ -1603,7 +1603,7 @@
    ],
    "sha256": "ff18a4c8682d36ccab781a757d2c3f94acea849088c57d637469a7c70721a96d",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R16.Y16C.Ends.far_end",
     "R16.Y16C.Ends.near_end",
@@ -1625,7 +1625,7 @@
    ],
    "sha256": "651c6bac371eeb9584fd8e705a1e32f27b5866c7759288e53dc8829e607b4f38",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R16.Y16C.Speed.yukawa_far",
     "R16.Y16C.Speed.yukawa_near",
@@ -1646,7 +1646,7 @@
    "imports": [],
    "sha256": "fea8326a6c9b8efdb2d2dcda9e26ef222d20becd53cc2a8e9da2ff7bb24fce5c",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R16.Y16B.Fock.split",
     "R16.Y16B.Fock.SigF_eq",
@@ -1691,7 +1691,7 @@
    ],
    "sha256": "340983557c5b3c8f2f442354a58838f1a5042b3225d68653beeba571d10c6427",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R16.Y16B.Coef.defs_eq",
     "R16.Y16B.Coef.kept_is_vertex",
@@ -1718,7 +1718,7 @@
    ],
    "sha256": "bb0ce7da90a25808a914d021a71a45682353e00bb8b12a94bd329ed373083418",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R16.Y16B.Final.response_coefficient",
     "R16.Y16B.Final.same_coefficient",
@@ -1785,7 +1785,7 @@
    ],
    "sha256": "1cffba2935ec00d92ea8a13ea3d3118cf4c440684aa7a00a0d426e117bd6ff73",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R17.Z17C.Final.M_tendsto",
     "R17.Z17C.Final.response_ray",
@@ -1806,7 +1806,7 @@
    ],
    "sha256": "88d388161094d05d368c21f18d224c1fab0d03b462dad7572b3a4bed68edb2a8",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R17.Z17B.Cutoff.cutoff_regulator",
     "R17.Z17B.Cutoff.cutoff_formula",
@@ -1829,7 +1829,7 @@
    ],
    "sha256": "b50cc3a22401da802a13d895ea8ed5ed6c56e7fd5ace7752c75c6d01ea795b6e",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R17.Z17B.Series.quartic_series"
    ]
@@ -1909,7 +1909,7 @@
    ],
    "sha256": "d0575f3dc24815ffbfa275e67b38cb4fcd34e825939b7ebfbc68299d3637fd38",
    "runner": "passed",
-   "statement_checked_by_other_family": "not yet",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R17.Z17A.Reader.box_coefficients",
     "R17.Z17A.Reader.response_general",
@@ -1937,7 +1937,7 @@
     "mybq5bjk-ki7qoh"
    ],
    "sha256": "5641bdadb592a5c46a7a373679c7c05717b94337317127d50b9f7bc1fb5986f6",
-   "runner": "pending",
+   "runner": "passed",
    "statement_checked_by_other_family": "not yet",
    "theorems_stated": [
     "R17.Z17E.Box.cutoff_continuous",
@@ -1976,7 +1976,7 @@
     "mybq7wrn-eqzbm1"
    ],
    "sha256": "5b3d02a986b98cbb7b6d94ad4d0b3dceedd9a2682a2ccf8e0bca4821f2f9946a",
-   "runner": "pending",
+   "runner": "passed",
    "statement_checked_by_other_family": "not yet",
    "theorems_stated": [
     "R17.Z17D.Form.sq_W",
@@ -1995,7 +1995,7 @@
     "mybqbi9u-k3mff6"
    ],
    "sha256": "6b3438c86d6ad95bbd4a3b94057cd4093a6c00a4066ee6c525b7c9ef1210ca04",
-   "runner": "pending",
+   "runner": "passed",
    "statement_checked_by_other_family": "not yet",
    "theorems_stated": [
     "R17.Z17D.Key.psi_energy",
@@ -2017,8 +2017,8 @@
     "myborkd4-7agp1l"
    ],
    "sha256": "b72b4c39e556756346fa49583db2e1f0499fd285b4bbb09d0b3d6ee3df9cb4fd",
-   "runner": "pending",
-   "statement_checked_by_other_family": "not yet",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
    "theorems_stated": [
     "R17.Z17D.Reader.energy_converges",
     "R17.Z17D.Reader.noninteracting_ground",
