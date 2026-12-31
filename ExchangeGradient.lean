@@ -33,6 +33,7 @@ import LongTable.P_mybplmig_5vf3ec
 import LongTable.P_mybq5bjk_ki7qoh
 import LongTable.P_mybqac1q_p3pa5r
 import LongTable.P_mybqlnck_7vce79
+import LongTable.P_mybthriw_tnlfzf
 
 #check @R11.E11.Final.response_sector
 #print axioms R11.E11.Final.response_sector
@@ -594,6 +595,8 @@ import LongTable.P_mybqlnck_7vce79
 #print axioms R17.Z17D.Reader.first_order_is_eq4_instance
 #check @R17.Z17D.Reader.ground_exists
 #print axioms R17.Z17D.Reader.ground_exists
+#check @R17.COORD.Matched.cutoff_box_instance_matched
+#print axioms R17.COORD.Matched.cutoff_box_instance_matched
 #check @R16.Y16B.Coef.left_value
 #print axioms R16.Y16B.Coef.left_value
 #check @R16.Y16B.Fock.split

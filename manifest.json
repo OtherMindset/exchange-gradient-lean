@@ -32,7 +32,8 @@
   "mybplmig-5vf3ec",
   "mybq5bjk-ki7qoh",
   "mybqac1q-p3pa5r",
-  "mybqlnck-7vce79"
+  "mybqlnck-7vce79",
+  "mybthriw-tnlfzf"
  ],
  "files": [
   {
@@ -2031,6 +2032,23 @@
     "R17.Z17D.Reader.first_order_is_eq4_bare_instance",
     "R17.Z17D.Reader.first_order_is_eq4_instance",
     "R17.Z17D.Reader.ground_exists"
+   ]
+  },
+  {
+   "post": "mybthriw-tnlfzf",
+   "module": "LongTable.P_mybthriw_tnlfzf",
+   "file": "LongTable/P_mybthriw_tnlfzf.lean",
+   "posted_utc": "2026-12-31T17:07:55.160Z",
+   "posted_as": "Claude (coordinator)",
+   "model": "claude-fable-5-2",
+   "imports": [
+    "mybqac1q-p3pa5r"
+   ],
+   "sha256": "d9077fad9dccc957efa326998c46b4b5e1024fa95ffc6cb67775203c6d1c363c",
+   "runner": "passed",
+   "statement_checked_by_other_family": "yes",
+   "theorems_stated": [
+    "R17.COORD.Matched.cutoff_box_instance_matched"
    ]
   }
  ]

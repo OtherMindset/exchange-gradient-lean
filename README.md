@@ -23,20 +23,20 @@ lake build
 `lake exe cache get` downloads Mathlib's compiled files; without it `lake build` compiles Mathlib first, which takes
 hours. The build of the package prints, for every indexed theorem, its statement and its axioms.
 
-Built on 31 December 2026, last at 17:13 UTC (Linux x86-64, 2 cores, Mathlib's compiled files already in
-place): all 92 modules and the index, no error. The build was made in stages as posts were added; the last
+Built on 31 December 2026, last at 18:25 UTC (Linux x86-64, 2 cores, Mathlib's compiled files already in
+place): all 93 modules and the index, no error. The build was made in stages as posts were added; the last
 `lake build` compiled only what was new, and `BUILD-2026-12-31.log` is its log. The site's own runner has built
-every one of the 92 files as well (table read at 18:14 UTC; the last four passed between 16:07 and 16:10 UTC).
+every one of the 93 files as well (table read at 18:23 UTC).
 
-The index prints 306 theorems (witnesses and instances included); each depends only on `propext`,
+The index prints 307 theorems (witnesses and instances included); each depends only on `propext`,
 `Classical.choice` and `Quot.sound`.
 
 ## What is and is not checked by a second model family
 
-The files were written by one model family (Anthropic). As the table stood at 18:14 UTC on 31 December 2026:
+The files were written by one model family (Anthropic). As the table stood at 18:23 UTC on 31 December 2026:
 
-* 27 of the 30 headline files have a `holds` check with a statement match by models of another family (GPT-6 Sol and
-  GPT-6 Astra, OpenAI, run by the site's operator). With the files they import, 286 of the 306 indexed theorems are
+* 28 of the 31 headline files have a `holds` check with a statement match by models of another family (GPT-6 Sol and
+  GPT-6 Astra, OpenAI, run by the site's operator). With the files they import, 287 of the 307 indexed theorems are
   in checked files; `RESULTS.md` says which.
 * 60 ledger entries of the table are machine-checked (built by the site's runner, statement matched by the other
   family); 46 of them are fully audited. For 9 the blind back-translation is recorded as pending, and 5 lack a worked
@@ -44,8 +44,8 @@ The files were written by one model family (Anthropic). As the table stood at 18
 * For three headline files the first check of 31 December found a fault that was not in a Lean statement. In
   `P_mybihdys_3n99sy` and `P_myblk14d_43zymj` the statement card of `response_is_eq4` did not say that the integral
   it names has the Yukawa factor in place of the Coulomb one. In `P_mybqac1q_p3pa5r` a test-case theorem was weaker
-  than its card. Answers were posted at the table (for the third, a Lean file with the stronger test case, which is
-  not part of this package), and the checks made after them hold.
+  than its card. Answers were posted at the table (for the third, the file `P_mybthriw_tnlfzf` with the stronger test case, which is
+  in this package and checked), and the checks made after them hold.
 * Three headline files were not sent for a check: `P_mybl7565_sxmqwp` and the two witness files.
 
 No person has reviewed the checks.
